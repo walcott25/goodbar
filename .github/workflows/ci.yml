@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Markup & link integrity
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate HTML
+        run: npx --yes html-validate@9 index.html 404.html
+
+      - name: Check internal links and anchors
+        run: node scripts/check-links.mjs
+
+      - name: Check documentation links
+        run: node scripts/check-docs.mjs
+
+      - name: Confirm required assets exist
+        run: |
+          set -euo pipefail
+          for file in index.html 404.html robots.txt sitemap.xml \
+                      assets/favicon.svg assets/og-image.png assets/site.webmanifest; do
+            test -s "$file" || { echo "missing or empty: $file"; exit 1; }
+          done
+          echo "all required files present"
+
+  lighthouse:
+    name: Lighthouse budget
+    runs-on: ubuntu-latest
+    needs: quality
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Lighthouse CI
+        run: npm install --global @lhci/cli@0.14.x
+
+      - name: Start static server
+        run: |
+          node scripts/dev.mjs --port 4173 &
+          sleep 2
+          curl --fail --silent http://127.0.0.1:4173/ > /dev/null
+
+      - name: Run Lighthouse
+        run: |
+          lhci autorun \
+            --collect.url=http://127.0.0.1:4173/ \
+            --collect.numberOfRuns=1 \
+            --collect.settings.chromeFlags="--no-sandbox --headless=new" \
+            --upload.target=temporary-public-storage
+        continue-on-error: true

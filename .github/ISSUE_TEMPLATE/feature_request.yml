@@ -1,0 +1,77 @@
+name: Feature request
+description: Suggest a capability, a design improvement, or a performance/accessibility enhancement.
+title: "[feat]: "
+labels: ["enhancement", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project values small, focused changes. The strongest proposals explain
+        the user problem first and the implementation second.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the user need, not the solution.
+      placeholder: Shoppers cannot tell which bar is nut-free without opening each product.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should change? Sketches and copy drafts are welcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What else did you weigh, and why is this better?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Design / visual polish
+        - Shop or product experience
+        - Cart or checkout
+        - Quiz
+        - Content or copy
+        - Accessibility
+        - Performance
+        - SEO
+        - Developer experience / tooling
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: Estimated scope
+      options:
+        - Small (copy, spacing, one component)
+        - Medium (new section or interaction)
+        - Large (architecture or commerce integration)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Project constraints
+      options:
+        - label: This can be done without adding a build step or framework.
+          required: false
+        - label: This preserves the no-JS content fallback and reduced-motion support.
+          required: false
+        - label: I am willing to open a pull request for this.
+          required: false

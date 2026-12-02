@@ -1,0 +1,98 @@
+name: Bug report
+description: Something looks broken, behaves unexpectedly, or fails an accessibility check.
+title: "[bug]: "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Screenshots and exact viewport
+        widths make fixes dramatically faster.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the actual behaviour and what you expected instead.
+      placeholder: |
+        Actual: the cart badge shows 2 after adding one bar.
+        Expected: it should show 1.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps from a fresh page load.
+      placeholder: |
+        1. Open the shop section
+        2. Add Peanut Butter Crunch to the bag
+        3. Reload the page
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Where did it happen?
+      description: Live URL or local URL, including any query string.
+      placeholder: https://goodbar.codedematrixtech.com/#shop
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Layout / responsive
+        - Shop or product dialog
+        - Cart or checkout
+        - Quiz
+        - Reviews or FAQ
+        - Navigation or mobile menu
+        - Motion / animation
+        - Accessibility
+        - Performance
+        - SEO / metadata
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and OS
+      placeholder: Chrome 133 on Windows 11
+    validations:
+      required: true
+
+  - type: input
+    id: viewport
+    attributes:
+      label: Viewport width
+      description: Approximate is fine. Include DPR if it matters.
+      placeholder: 390 px (iPhone 14), DPR 3
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots, recording, or console output
+      description: Drag files here, or paste console errors.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I reproduced this on a fresh reload (not only after a hot edit).
+          required: true
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: This is not a security vulnerability (those go through SECURITY.md).
+          required: true
