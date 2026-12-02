@@ -1,0 +1,36 @@
+# --- OS noise -------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.local
+*~
+
+# --- Editors --------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+
+# --- Dependencies ---------------------------------------------------------
+node_modules/
+.pnp/
+.pnp.js
+
+# --- Build output / caches ------------------------------------------------
+dist/
+build/
+.cache/
+.lighthouseci/
+playwright-report/
+test-results/
+
+# --- Local screenshots ----------------------------------------------------
+assets/*.tmp.png
+
+# --- Secrets / environment ------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key

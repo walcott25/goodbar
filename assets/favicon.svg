@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="goodbar.">
+  <rect width="512" height="512" rx="116" fill="#ddeb79"/>
+  <rect x="14" y="14" width="484" height="484" rx="102" fill="none" stroke="#24271f" stroke-width="16"/>
+  <text x="256" y="372" text-anchor="middle"
+        font-family="Impact, 'Arial Black', 'Helvetica Neue', sans-serif"
+        font-weight="900" font-size="330" letter-spacing="-12" fill="#24271f">g.</text>
+</svg>

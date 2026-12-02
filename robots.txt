@@ -1,0 +1,6 @@
+# goodbar. — public crawling rules
+User-agent: *
+Allow: /
+
+# Block nothing on this static storefront; keep the demo tidy for crawlers.
+Sitemap: https://goodbar.codedematrixtech.com/sitemap.xml

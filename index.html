@@ -1,0 +1,4010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f5ec">
+  <meta name="description" content="Meet goodbar. Big flavor, real ingredients, and 20g of plant-powered protein. A little bar. A lot of good.">
+  <meta name="application-name" content="goodbar.">
+  <meta name="author" content="CodeDeMatrix Technologies">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>goodbar. — Good fuel. Great feel.</title>
+
+  <link rel="canonical" href="https://goodbar.codedematrixtech.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="goodbar.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://goodbar.codedematrixtech.com/">
+  <meta property="og:title" content="goodbar. — Good fuel. Great feel.">
+  <meta property="og:description" content="Big flavor. Real ingredients. 20g of plant-powered protein. Meet the little bar that makes your everyday a little better.">
+  <meta property="og:image" content="https://goodbar.codedematrixtech.com/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="goodbar. protein bars in three flavors on a cream background">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="goodbar. — Good fuel. Great feel.">
+  <meta name="twitter:description" content="Big flavor. Real ingredients. 20g of plant-powered protein. A little bar. A lot of good.">
+  <meta name="twitter:image" content="https://goodbar.codedematrixtech.com/assets/og-image.png">
+  <meta name="twitter:image:alt" content="goodbar. protein bars in three flavors on a cream background">
+
+  <!-- Icons & install metadata -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="assets/site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cream: #f7f5ec;
+      --paper: #fffdf7;
+      --ink: #24271f;
+      --muted: #6b6f63;
+      --lime: #ddeb79;
+      --lime-deep: #c4d75b;
+      --sage: #e3e8d6;
+      --lavender: #e9e1f0;
+      --peach: #f0d7c7;
+      --line: rgba(36, 39, 31, .16);
+      --shadow: 0 24px 60px rgba(36, 39, 31, .12);
+      --font: "DM Sans", sans-serif;
+      --display: "Barlow Condensed", Impact, sans-serif;
+      --ease: cubic-bezier(.22, 1, .36, 1);
+      --motion-intensity: 1;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at 8% 8%, rgba(221, 235, 121, .18), transparent 22rem),
+        radial-gradient(circle at 95% 28%, rgba(233, 225, 240, .4), transparent 26rem),
+        var(--cream);
+      color: var(--ink);
+      font-family: var(--font);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      pointer-events: none;
+      opacity: .035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+    }
+
+    body.dialog-open { overflow: hidden; }
+
+    button, input, select, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button { cursor: pointer; color: inherit; }
+    a { color: inherit; text-decoration: none; }
+    button, a { touch-action: manipulation; }
+    button:disabled { opacity: .42; cursor: not-allowed; }
+    img, svg { display: block; }
+    img { max-width: 100%; }
+    h1, h2, h3, p { margin: 0; }
+
+    :focus-visible {
+      outline: 3px solid #76559e;
+      outline-offset: 5px;
+    }
+
+    [hidden] { display: none !important; }
+
+    .shell {
+      width: min(100% - 52px, 1240px);
+      margin-inline: auto;
+    }
+
+    .display {
+      font-family: var(--display);
+      font-weight: 800;
+      line-height: .91;
+      letter-spacing: -.8px;
+      text-transform: uppercase;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+
+    .icon {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .icon-sm { width: 17px; height: 17px; }
+    .icon-flip-x { transform: rotate(180deg); }
+    .icon-rotate-90 { transform: rotate(-90deg); }
+
+    .button {
+      min-height: 54px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      padding: 17px 23px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      background: var(--ink);
+      color: var(--cream);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: background .22s, color .22s, box-shadow .25s, border-color .22s, transform .22s var(--ease);
+    }
+
+    .button:hover {
+      background: #424a32;
+      border-color: #424a32;
+      transform: translateY(-2px);
+      box-shadow: 0 15px 30px -13px rgba(36, 39, 31, .45);
+    }
+
+    .button .icon {
+      width: 18px;
+      height: 18px;
+      transition: transform .2s;
+    }
+
+    .button:hover .icon { transform: translateX(4px); }
+    .button-lime { background: var(--lime); color: var(--ink); border-color: var(--lime); }
+    .button-lime:hover { background: #ebf4a3; border-color: var(--ink); }
+
+    .text-link {
+      width: fit-content;
+      border: 0;
+      border-bottom: 1px solid currentColor;
+      border-radius: 0;
+      padding: 0 0 5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: none;
+      font-size: 11px;
+      font-weight: 700;
+      transition: gap .2s;
+    }
+
+    .text-link:hover { gap: 13px; }
+
+    .icon-button {
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      transition: background .2s, transform .2s, border-color .2s;
+    }
+
+    .icon-button:hover {
+      border-color: var(--ink);
+      background: var(--lime);
+      transform: translateY(-2px);
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 1000;
+      top: -90px;
+      left: 16px;
+      padding: 14px 20px;
+      border-radius: 4px;
+      background: var(--ink);
+      color: white;
+    }
+
+    .skip-link:focus { top: 12px; }
+
+    .svg-sprite {
+      position: absolute;
+      width: 0;
+      height: 0;
+      overflow: hidden;
+    }
+
+    .announcement {
+      min-height: 34px;
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: var(--ink);
+      color: var(--cream);
+      text-align: center;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+    }
+
+    .announcement .icon {
+      width: 12px;
+      height: 12px;
+      color: var(--lime);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid var(--line);
+      background: rgba(247, 245, 236, .88);
+      backdrop-filter: blur(18px) saturate(150%);
+    }
+
+    .nav {
+      height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .wordmark {
+      font-size: 38px;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -3px;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      margin-left: 30px;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      position: relative;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 1px;
+      background: currentColor;
+      transition: width .25s var(--ease);
+    }
+
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .quiz-nav {
+      border: 0;
+      padding: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: none;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+    }
+
+    .quiz-nav:hover { color: #71833b; }
+
+    .bag-button {
+      border: 0;
+      border-left: 1px solid var(--line);
+      padding: 8px 0 8px 22px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: none;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .bag-count {
+      min-width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--ink);
+      color: var(--cream);
+      font-size: 9px;
+      transition: transform .3s var(--ease);
+    }
+
+    .bag-count.pop { transform: scale(1.35); }
+
+    .mobile-toggle {
+      border: 0;
+      padding: 6px;
+      display: none;
+      background: none;
+    }
+
+    .mobile-nav {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      padding: 25px;
+      display: grid;
+      gap: 21px;
+      border-bottom: 1px solid var(--line);
+      background: rgba(247, 245, 236, .98);
+      box-shadow: 0 20px 30px rgba(36, 39, 31, .09);
+      backdrop-filter: blur(16px);
+    }
+
+    .mobile-nav a { font-size: 17px; font-weight: 600; }
+    .mobile-nav .quiz-nav { font-size: 11px; }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(600px 440px at 77% 40%, rgba(221, 235, 121, .23), transparent 67%),
+        radial-gradient(460px 400px at 10% 83%, rgba(233, 225, 240, .52), transparent 66%);
+    }
+
+    .hero-grid {
+      min-height: min(790px, calc(100svh - 116px));
+      padding-block: 50px 54px;
+      display: grid;
+      grid-template-columns: .92fr 1.08fr;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 4;
+      padding-top: 2px;
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.35px;
+      text-transform: uppercase;
+    }
+
+    .hero-eyebrow span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #81964b;
+      animation: pulse 2s infinite;
+    }
+
+    .hero h1 {
+      margin: 24px 0 25px;
+      font-size: clamp(84px, 8.4vw, 126px);
+      letter-spacing: -1.8px;
+    }
+
+    .hero h1 span { display: block; white-space: nowrap; }
+    .hero h1 span:last-child { color: #71813f; }
+
+    .hero-copy > p {
+      max-width: 390px;
+      color: #62665a;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .hero-cta { min-width: 226px; }
+
+    .social-proof {
+      margin-top: 31px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .avatars { display: flex; }
+
+    .avatars img {
+      width: 35px;
+      height: 35px;
+      border: 2px solid var(--cream);
+      border-radius: 50%;
+      object-fit: cover;
+      background: var(--sage);
+    }
+
+    .avatars img + img { margin-left: -10px; }
+
+    .rating-stars { display: flex; gap: 2px; }
+
+    .rating-stars .icon {
+      width: 12px;
+      height: 12px;
+      fill: var(--ink);
+      stroke-width: 0;
+    }
+
+    .social-proof p {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    .social-proof p strong { color: var(--ink); }
+
+    .hero-art {
+      position: relative;
+      width: 105%;
+      max-width: 650px;
+      aspect-ratio: 1.07;
+      margin-left: -2%;
+      transform: translate3d(var(--tx, 0), var(--ty, 0), 0);
+      will-change: transform;
+      perspective: 900px;
+    }
+
+    .scene-disc {
+      position: absolute;
+      inset: 7% 3% 4% 6%;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 35% 24%, rgba(255,255,255,.72), transparent 38%),
+        var(--sage);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.35);
+    }
+
+    .scene-orbit {
+      position: absolute;
+      inset: 3% -2% -2% 2%;
+      border: 1px solid rgba(93, 108, 59, .25);
+      border-radius: 50%;
+      transform: rotate(-20deg);
+    }
+
+    .hero-pack {
+      position: absolute;
+      width: 84%;
+      height: auto;
+      filter: drop-shadow(5px 17px 11px rgba(51, 55, 30, .18));
+      animation: float 7s ease-in-out infinite;
+      will-change: translate;
+    }
+
+    .pack-back {
+      top: 15%;
+      left: 12%;
+      width: 79%;
+      z-index: 2;
+      transform: rotate(-17deg);
+      animation-delay: -2s;
+    }
+
+    .pack-mid {
+      top: 34%;
+      left: 7%;
+      width: 83%;
+      z-index: 3;
+      transform: rotate(-6deg);
+      animation-delay: -4s;
+    }
+
+    .pack-front {
+      top: 53%;
+      left: 12%;
+      z-index: 4;
+      transform: rotate(11deg);
+    }
+
+    .protein-seal {
+      position: absolute;
+      top: 1%;
+      right: -1%;
+      z-index: 7;
+      width: 124px;
+      height: 124px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: var(--lime);
+      clip-path: polygon(50% 0%,58% 7%,69% 4%,74% 14%,86% 14%,87% 26%,97% 31%,94% 42%,100% 50%,93% 58%,96% 69%,85% 74%,85% 86%,74% 87%,69% 97%,58% 94%,50% 100%,42% 93%,31% 96%,26% 85%,14% 86%,13% 74%,3% 69%,6% 58%,0% 50%,7% 42%,4% 31%,15% 26%,14% 14%,26% 13%,31% 3%,42% 6%);
+      animation: spin-slow 18s linear infinite;
+    }
+
+    .protein-seal strong {
+      font-family: var(--display);
+      font-size: 43px;
+      line-height: .9;
+    }
+
+    .protein-seal span {
+      margin-top: 6px;
+      text-align: center;
+      font-size: 9px;
+      line-height: 1.3;
+      font-weight: 800;
+      letter-spacing: .8px;
+    }
+
+    .cocoa-bite {
+      position: absolute;
+      z-index: 5;
+      width: 73px;
+      height: 73px;
+      filter: drop-shadow(4px 9px 6px rgba(58, 40, 26, .15));
+    }
+
+    .cocoa-bite.one { top: 14%; left: 1%; transform: rotate(-21deg); }
+    .cocoa-bite.two { right: 1%; bottom: 1%; width: 83px; height: 83px; transform: rotate(16deg); }
+
+    .scene-spark {
+      position: absolute;
+      top: 40%;
+      right: 1%;
+      width: 25px;
+      height: 25px;
+      color: #555c3c;
+      transform: rotate(10deg);
+      animation: twinkle 2.8s ease-in-out infinite;
+    }
+
+    .scene-spark.small {
+      top: 81%;
+      left: 7%;
+      width: 18px;
+      height: 18px;
+      animation-delay: -1.4s;
+    }
+
+    .scene-crumb {
+      position: absolute;
+      top: 9%;
+      left: 17%;
+      width: 8px;
+      height: 9px;
+      border-radius: 2px;
+      background: #5f3727;
+      transform: rotate(23deg);
+    }
+
+    .scene-crumb.second {
+      top: auto;
+      right: 15%;
+      bottom: 0;
+      left: auto;
+      width: 5px;
+      height: 6px;
+    }
+
+    .hand-note {
+      position: absolute;
+      bottom: -3%;
+      left: 17%;
+      z-index: 7;
+      font-family: "Caveat", cursive;
+      font-size: 26px;
+      line-height: .95;
+      transform: rotate(-7deg);
+    }
+
+    .hand-arrow {
+      position: absolute;
+      bottom: 0;
+      left: 46%;
+      z-index: 6;
+      width: 76px;
+      height: 57px;
+      transform: rotate(-10deg);
+    }
+
+    .benefits {
+      position: relative;
+      overflow: hidden;
+      border-block: 1px solid var(--ink);
+      background: var(--lime);
+    }
+
+    .ticker {
+      width: max-content;
+      min-width: 100%;
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      animation: ticker 28s linear infinite;
+    }
+
+    .benefits:hover .ticker { animation-play-state: paused; }
+
+    .benefit {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+      font-family: var(--display);
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: .3px;
+    }
+
+    .benefit .icon { width: 25px; height: 25px; stroke-width: 1.4; }
+    .benefit-divider { width: 4px; height: 4px; border-radius: 50%; background: var(--ink); }
+
+    .shop-section {
+      padding: 88px 0 92px;
+      background: rgba(255, 253, 247, .46);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .section-heading h2 {
+      margin-top: 12px;
+      font-size: clamp(43px, 4.6vw, 62px);
+    }
+
+    .shop-filters {
+      margin: 28px 0 29px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .filter-button {
+      border: 1px solid #cfd2c4;
+      border-radius: 999px;
+      padding: 10px 18px;
+      background: transparent;
+      font-size: 10px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: all .2s;
+    }
+
+    .filter-button:hover {
+      border-color: var(--ink);
+      transform: translateY(-1px);
+    }
+
+    .filter-button.active {
+      border-color: var(--ink);
+      background: var(--ink);
+      color: var(--cream);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .product-card { min-width: 0; }
+
+    .product-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1.24;
+      border: 0;
+      border-radius: 12px;
+      padding: 0;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      isolation: isolate;
+      transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--lift, 0px));
+      transition: box-shadow .35s var(--ease), transform .18s ease-out;
+    }
+
+    .product-media::before {
+      content: "";
+      position: absolute;
+      width: 83%;
+      aspect-ratio: 1;
+      border: 1px solid rgba(255, 255, 255, .62);
+      border-radius: 50%;
+    }
+
+    .product-media:hover {
+      box-shadow: 0 22px 42px -20px rgba(36, 39, 31, .42);
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      z-index: 5;
+      padding: 7px 10px;
+      border-radius: 3px;
+      background: rgba(255, 253, 247, .92);
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: .7px;
+      box-shadow: 0 4px 12px rgba(36, 39, 31, .06);
+    }
+
+    .single-pack {
+      position: relative;
+      z-index: 2;
+      width: 92%;
+      transform: rotate(-12deg);
+      filter: drop-shadow(4px 14px 8px rgba(41, 44, 33, .17));
+      transition: transform .4s var(--ease);
+    }
+
+    .product-media:hover .single-pack {
+      transform: rotate(-7deg) translateY(-8px) scale(1.02);
+    }
+
+    .peek {
+      position: absolute;
+      bottom: 15px;
+      z-index: 6;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      opacity: 0;
+      transform: translateY(4px);
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      transition: opacity .2s, transform .2s;
+    }
+
+    .product-media:hover .peek,
+    .product-media:focus-visible .peek {
+      opacity: 1;
+      transform: none;
+    }
+
+    .mix-art {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .mix-art svg {
+      position: absolute;
+      width: 77%;
+      filter: drop-shadow(3px 8px 5px rgba(40, 43, 34, .16));
+      transition: translate .3s var(--ease);
+    }
+
+    .mix-art svg:nth-child(1) { top: 14%; left: 14%; transform: rotate(-16deg); }
+    .mix-art svg:nth-child(2) { top: 33%; left: 10%; transform: rotate(-5deg); }
+    .mix-art svg:nth-child(3) { top: 51%; left: 14%; transform: rotate(9deg); }
+    .product-media:hover .mix-art svg:nth-child(1) { translate: 0 -5px; }
+    .product-media:hover .mix-art svg:nth-child(3) { translate: 0 5px; }
+
+    .product-rating {
+      margin-top: 17px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 9px;
+    }
+
+    .product-rating .rating-stars .icon { width: 10px; height: 10px; }
+    .product-rating span { color: var(--muted); }
+
+    .product-name-row {
+      margin-top: 7px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .product-name-row h3 {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -.4px;
+    }
+
+    .product-price { font-size: 14px; font-weight: 700; }
+    .product-meta { margin-top: 6px; color: var(--muted); font-size: 11px; }
+
+    .add-button {
+      width: 100%;
+      margin-top: 17px;
+      border: 1px solid #bec2b2;
+      border-radius: 999px;
+      padding: 14px 17px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: transparent;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .7px;
+      transition: all .2s;
+    }
+
+    .add-button:hover {
+      border-color: var(--ink);
+      background: var(--lime);
+      transform: translateY(-1px);
+    }
+
+    .add-button .icon { width: 16px; height: 16px; }
+
+    .shop-note {
+      margin-top: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .ingredients-section {
+      position: relative;
+      overflow: hidden;
+      padding: 82px 0;
+      background: var(--lavender);
+    }
+
+    .ingredients-section::after {
+      content: "";
+      position: absolute;
+      right: -160px;
+      bottom: -240px;
+      width: 520px;
+      height: 520px;
+      border: 1px solid rgba(77, 63, 92, .14);
+      border-radius: 50%;
+      box-shadow: 0 0 0 70px rgba(255,255,255,.08), 0 0 0 140px rgba(255,255,255,.05);
+    }
+
+    .ingredients-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr .95fr;
+      gap: 90px;
+      align-items: center;
+    }
+
+    .ingredient-photo {
+      position: relative;
+      min-height: 510px;
+    }
+
+    .ingredient-photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+      background: #634a35;
+      box-shadow: var(--shadow);
+    }
+
+    .photo-caption {
+      position: absolute;
+      right: 22px;
+      bottom: 22px;
+      left: 22px;
+      padding: 17px 19px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-radius: 8px;
+      background: var(--paper);
+      box-shadow: 0 12px 28px rgba(36, 39, 31, .12);
+    }
+
+    .photo-caption span {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .photo-sticker {
+      position: absolute;
+      top: -27px;
+      right: -30px;
+      z-index: 3;
+      width: 112px;
+      height: 112px;
+      border: 1px solid var(--ink);
+      border-radius: 50%;
+      display: grid;
+      align-content: center;
+      text-align: center;
+      background: var(--lime);
+      outline: 6px solid var(--lime);
+      transform: rotate(12deg);
+      box-shadow: 0 12px 26px rgba(36,39,31,.12);
+    }
+
+    .photo-sticker span { font-size: 9px; font-weight: 800; letter-spacing: .5px; }
+    .photo-sticker strong { font-family: var(--display); font-size: 34px; line-height: 1.1; }
+
+    .ingredients-copy h2 {
+      margin: 15px 0 20px;
+      font-size: clamp(48px, 4.7vw, 66px);
+    }
+
+    .ingredients-intro {
+      max-width: 390px;
+      color: #696570;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .ingredient-points {
+      margin-top: 27px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .ingredient-point {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+    }
+
+    .ingredient-icon {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+      border: 1px solid #a69daf;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+    }
+
+    .ingredient-icon .icon { width: 17px; height: 17px; }
+    .ingredient-point h3 { margin-bottom: 5px; font-size: 12px; }
+    .ingredient-point p { color: #6d6773; font-size: 11px; line-height: 1.55; }
+    .ingredients-copy .text-link { margin-top: 29px; }
+
+    .ingredient-metrics {
+      margin-top: 32px;
+      padding-top: 25px;
+      border-top: 1px solid rgba(81, 70, 91, .18);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .ingredient-metrics strong {
+      display: block;
+      font-family: var(--display);
+      font-size: 31px;
+      line-height: 1;
+    }
+
+    .ingredient-metrics span {
+      display: block;
+      margin-top: 5px;
+      color: #77717c;
+      font-size: 9px;
+      line-height: 1.35;
+      text-transform: uppercase;
+      letter-spacing: .45px;
+    }
+
+    .reviews-section {
+      padding: 88px 0 80px;
+    }
+
+    .review-top { text-align: center; }
+
+    .review-top .rating-stars {
+      justify-content: center;
+      gap: 4px;
+      margin-bottom: 14px;
+    }
+
+    .review-top .rating-stars .icon { width: 16px; height: 16px; }
+    .review-top h2 { font-size: clamp(43px, 4.5vw, 59px); }
+    .review-top p { margin-top: 13px; color: var(--muted); font-size: 11px; }
+
+    .review-strip {
+      margin-top: 38px;
+      padding-bottom: 8px;
+      display: flex;
+      gap: 23px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      scroll-snap-type: x mandatory;
+    }
+
+    .review-strip::-webkit-scrollbar { display: none; }
+
+    .review-card {
+      flex: 0 0 calc((100% - 46px) / 3);
+      min-height: 285px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      scroll-snap-align: start;
+      background: rgba(255, 253, 247, .68);
+      transition: transform .3s var(--ease), box-shadow .3s;
+    }
+
+    .review-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 35px -20px rgba(36, 39, 31, .28);
+    }
+
+    .review-card .rating-stars { margin-bottom: 18px; }
+
+    .review-card blockquote {
+      flex: 1;
+      margin-bottom: 24px;
+      font-size: 17px;
+      line-height: 1.55;
+      letter-spacing: -.35px;
+      font-weight: 500;
+    }
+
+    .review-author { display: flex; align-items: center; gap: 9px; }
+
+    .review-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 10px;
+      font-weight: 800;
+    }
+
+    .review-author strong { font-size: 10px; }
+
+    .review-verified {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      color: var(--muted);
+      font-size: 8px;
+    }
+
+    .review-verified .icon { width: 11px; height: 11px; }
+
+    .review-controls {
+      margin-top: 24px;
+      display: flex;
+      justify-content: center;
+      gap: 9px;
+    }
+
+    .review-controls .icon-button { width: 35px; height: 35px; }
+    .review-controls .icon { width: 16px; height: 16px; }
+
+    .faq-section { padding: 30px 0 86px; }
+
+    .faq-grid {
+      padding-top: 62px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 70px;
+    }
+
+    .faq-grid h2 { margin-top: 13px; font-size: 54px; }
+    .faq-grid > div > p { margin-top: 17px; color: var(--muted); font-size: 12px; line-height: 1.75; }
+
+    details {
+      border-bottom: 1px solid #cfd2c5;
+    }
+
+    details:first-child { border-top: 1px solid #cfd2c5; }
+
+    summary {
+      padding: 21px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      list-style: none;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary .icon {
+      width: 17px;
+      height: 17px;
+      transition: transform .25s var(--ease);
+    }
+
+    details[open] summary .icon { transform: rotate(45deg); }
+
+    details p {
+      padding: 0 38px 22px 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .newsletter {
+      position: relative;
+      overflow: hidden;
+      padding: 54px 0;
+      border-top: 1px solid var(--ink);
+      background: var(--lime);
+    }
+
+    .newsletter::before {
+      content: "";
+      position: absolute;
+      width: 390px;
+      height: 390px;
+      right: -130px;
+      top: -210px;
+      border: 1px solid rgba(36,39,31,.16);
+      border-radius: 50%;
+      box-shadow: 0 0 0 55px rgba(255,255,255,.09), 0 0 0 110px rgba(255,255,255,.06);
+    }
+
+    .newsletter-inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr .85fr;
+      gap: 100px;
+      align-items: center;
+    }
+
+    .newsletter-copy { display: flex; align-items: center; gap: 26px; }
+    .newsletter-spark { width: 65px; height: 65px; flex-shrink: 0; stroke-width: 1; animation: twinkle 3s infinite; }
+    .newsletter h2 { font-size: 59px; }
+    .newsletter-form label { display: block; margin-bottom: 15px; font-size: 12px; font-weight: 500; }
+
+    .email-field {
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .email-field input {
+      width: 100%;
+      min-width: 0;
+      padding: 13px 0;
+      border: 0;
+      border-radius: 0;
+      outline-offset: 2px;
+      background: transparent;
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    .email-field input::placeholder { color: #5a643e; }
+
+    .email-field button {
+      margin-bottom: 5px;
+      border: 0;
+      border-radius: 3px;
+      padding: 10px 13px;
+      background: var(--ink);
+      color: var(--cream);
+      transition: background .2s;
+    }
+
+    .email-field button:hover { background: #4d5938; }
+    .newsletter-fineprint { margin-top: 11px; color: #606b3f; font-size: 9px; line-height: 1.6; }
+
+    .footer {
+      padding: 56px 0 24px;
+      background: var(--ink);
+      color: var(--cream);
+    }
+
+    .footer-main {
+      padding-bottom: 47px;
+      display: flex;
+      justify-content: space-between;
+      gap: 60px;
+    }
+
+    .footer-brand .wordmark {
+      font-size: 68px;
+      letter-spacing: -5px;
+    }
+
+    .footer-brand p {
+      margin-top: 14px;
+      color: #c4c8b9;
+      font-size: 11px;
+    }
+
+    .footer-brand .plugin-note {
+      margin-top: 11px;
+      color: #8b917f;
+      font-size: 9px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .footer-links {
+      padding-top: 6px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 80px;
+    }
+
+    .footer-links h3 {
+      margin-bottom: 18px;
+      color: #aeb49f;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+    }
+
+    .footer-links a,
+    .footer-links button {
+      display: block;
+      margin-top: 12px;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--cream);
+      text-align: left;
+      font-size: 11px;
+    }
+
+    .footer-links a:hover,
+    .footer-links button:hover { color: var(--lime); }
+
+    .footer-tagline {
+      align-self: center;
+      color: var(--lime);
+      font-family: "Caveat", cursive;
+      font-size: 30px;
+      line-height: 1.05;
+      transform: rotate(-8deg);
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, .15);
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      color: #b9beac;
+      font-size: 9px;
+    }
+
+    .footer-bottom-links { display: flex; gap: 20px; }
+
+    .footer-bottom button {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: inherit;
+      font-size: 9px;
+    }
+
+    dialog {
+      padding: 0;
+      border: 0;
+      color: var(--ink);
+      background: var(--cream);
+    }
+
+    dialog::backdrop {
+      background: rgba(25, 29, 22, .65);
+      backdrop-filter: blur(5px);
+    }
+
+    .modal {
+      width: min(820px, calc(100% - 36px));
+      max-height: calc(100svh - 48px);
+      border-radius: 14px;
+      overflow: auto;
+    }
+
+    .modal[open] { animation: modal-in .25s var(--ease); }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 10;
+      background: var(--cream);
+    }
+
+    .product-modal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .product-modal-art {
+      min-height: 490px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .product-modal-art > svg {
+      width: 105%;
+      transform: rotate(-13deg);
+      filter: drop-shadow(4px 16px 12px rgba(38, 42, 33, .16));
+    }
+
+    .product-modal-art .mix-art { height: 350px; }
+
+    .product-modal-copy { padding: 58px 32px 36px; }
+    .product-modal-copy h2 { margin: 14px 0; font-size: 43px; }
+    .product-modal-copy > p { margin-top: 13px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+
+    .nutrition-row {
+      margin: 23px 0;
+      padding: 15px 0;
+      border-block: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+    }
+
+    .nutrition-row div + div { border-left: 1px solid var(--line); }
+    .nutrition-row strong { display: block; font-family: var(--display); font-size: 27px; line-height: 1; }
+    .nutrition-row span { font-size: 8px; letter-spacing: .5px; text-transform: uppercase; }
+
+    .purchase-row { margin-top: 19px; display: flex; gap: 10px; }
+
+    .quantity-control {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid #c7cbbc;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .quantity-control button {
+      width: 29px;
+      height: 35px;
+      border: 0;
+      display: grid;
+      place-items: center;
+      background: none;
+    }
+
+    .quantity-control button .icon { width: 12px; height: 12px; }
+    .quantity-control span { min-width: 22px; text-align: center; font-size: 11px; }
+
+    .purchase-row .button {
+      flex: 1;
+      min-height: 48px;
+      gap: 10px;
+      padding: 14px 16px;
+      font-size: 9px;
+      letter-spacing: .4px;
+    }
+
+    .modal-mini-note {
+      margin-top: 12px !important;
+      text-align: center;
+      font-size: 9px !important;
+    }
+
+    .cart-dialog {
+      position: fixed;
+      inset: 0 0 0 auto;
+      width: min(450px, 100%);
+      max-width: 100%;
+      height: 100dvh;
+      max-height: 100dvh;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    .cart-dialog[open] {
+      display: flex;
+      flex-direction: column;
+      animation: slide-in .3s var(--ease);
+    }
+
+    .cart-heading {
+      padding: 24px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cart-heading h2 { font-size: 35px; }
+    .cart-shipping { padding: 20px 24px; background: #eef0e2; }
+    .cart-shipping p { text-align: center; font-size: 11px; }
+
+    .shipping-progress {
+      height: 5px;
+      margin-top: 12px;
+      border-radius: 5px;
+      overflow: hidden;
+      background: #d9ddcb;
+    }
+
+    .shipping-progress span {
+      display: block;
+      width: 0;
+      height: 100%;
+      border-radius: inherit;
+      background: #718346;
+      transition: width .3s;
+    }
+
+    .cart-items {
+      flex: 1;
+      padding: 5px 24px;
+      overflow-y: auto;
+    }
+
+    .cart-item {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 95px 1fr;
+      gap: 16px;
+    }
+
+    .cart-item-art {
+      height: 96px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .cart-item-art svg {
+      width: 113%;
+      transform: rotate(-15deg);
+      filter: drop-shadow(2px 5px 3px rgba(38, 42, 33, .13));
+    }
+
+    .cart-item-name { display: flex; justify-content: space-between; gap: 9px; }
+    .cart-item-name h3 { font-size: 12px; }
+    .cart-item-name strong { font-size: 12px; }
+    .cart-item-detail p { margin-top: 6px; color: var(--muted); font-size: 10px; }
+
+    .cart-item-controls {
+      margin-top: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .remove-button {
+      border: 0;
+      padding: 4px 0;
+      background: none;
+      color: var(--muted);
+      font-size: 9px;
+      text-decoration: underline;
+    }
+
+    .cart-bottom { padding: 23px 24px; border-top: 1px solid var(--line); }
+    .cart-subtotal { display: flex; align-items: center; justify-content: space-between; font-size: 15px; font-weight: 800; }
+    .cart-bottom p { margin-top: 8px; color: var(--muted); font-size: 10px; }
+    .cart-bottom .button { width: 100%; margin-top: 20px; }
+
+    .cart-continue {
+      display: block;
+      margin: 14px auto 0;
+      border: 0;
+      background: none;
+      font-size: 10px;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .empty-cart {
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .empty-cart .icon { width: 48px; height: 48px; margin-bottom: 20px; stroke-width: 1; }
+    .empty-cart h3 { font-family: var(--display); font-size: 23px; text-transform: uppercase; }
+    .empty-cart p { margin-top: 10px; color: var(--muted); font-size: 12px; }
+    .empty-cart button { margin-top: 22px; }
+
+    .quiz-modal { max-width: 560px; }
+    .quiz-content { padding: 45px 40px 38px; }
+    .quiz-content h2 { margin-top: 16px; font-size: 43px; }
+    .quiz-content > p { margin-top: 14px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+
+    .quiz-progress {
+      margin: 23px 0 26px;
+      display: flex;
+      gap: 6px;
+    }
+
+    .quiz-progress span { height: 4px; flex: 1; border-radius: 4px; background: var(--line); }
+    .quiz-progress span.done { background: #85994b; }
+    .quiz-options { display: grid; gap: 11px; }
+
+    .quiz-option {
+      padding: 18px;
+      border: 1px solid #c8ccbd;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: transparent;
+      text-align: left;
+      font-size: 13px;
+      font-weight: 700;
+      transition: background .2s, border-color .2s, transform .2s;
+    }
+
+    .quiz-option:hover {
+      border-color: #98a259;
+      background: var(--lime);
+      transform: translateX(3px);
+    }
+
+    .quiz-option small {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 400;
+    }
+
+    .quiz-back {
+      margin-top: 20px;
+      border: 0;
+      padding: 0;
+      background: none;
+      font-size: 10px;
+      text-decoration: underline;
+    }
+
+    .quiz-result-art {
+      margin: 23px 0;
+      padding: 24px 28px;
+      border-radius: 10px;
+    }
+
+    .quiz-result-art svg {
+      width: 100%;
+      transform: rotate(-8deg);
+      filter: drop-shadow(3px 8px 5px rgba(38,42,33,.15));
+    }
+
+    .quiz-content .button { width: 100%; margin-top: 22px; }
+
+    .info-modal { max-width: 610px; padding: 44px 40px; }
+    .info-modal h2 { margin: 14px 0 23px; font-size: 43px; }
+    .info-body p { margin-top: 16px; color: var(--muted); font-size: 13px; line-height: 1.85; }
+    .info-body h3 { margin-top: 23px; font-size: 13px; }
+    .info-body ul { padding-left: 18px; color: var(--muted); font-size: 12px; line-height: 1.9; }
+
+    .checkout-modal { max-width: 550px; padding: 42px 35px 32px; }
+    .checkout-modal h2 { margin-top: 12px; font-size: 40px; }
+
+    .checkout-note {
+      margin-top: 17px;
+      padding: 12px 14px;
+      border-radius: 6px;
+      background: var(--sage);
+      font-size: 10px;
+      line-height: 1.6;
+    }
+
+    .checkout-form { margin-top: 23px; display: grid; gap: 15px; }
+    .checkout-form label { display: grid; gap: 7px; font-size: 10px; font-weight: 700; }
+
+    .checkout-form input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #c9cdbe;
+      border-radius: 5px;
+      background: #fffefa;
+      font-size: 12px;
+    }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .checkout-total { padding-block: 8px; display: flex; justify-content: space-between; font-size: 13px; }
+    .checkout-form .button { width: 100%; }
+
+    .order-success { padding: 20px 0; text-align: center; }
+
+    .success-icon {
+      width: 65px;
+      height: 65px;
+      margin: 10px auto 25px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--lime);
+    }
+
+    .success-icon .icon { width: 30px; height: 30px; }
+    .order-success p { margin-top: 18px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+    .order-success .button { margin-top: 25px; }
+
+    .toast {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 100;
+      max-width: calc(100% - 32px);
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      border-radius: 10px;
+      background: var(--ink);
+      color: var(--cream);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, .25);
+      opacity: 0;
+      translate: 0 120px;
+      pointer-events: none;
+      transition: translate .28s var(--ease), opacity .28s;
+    }
+
+    .toast.show { opacity: 1; translate: 0 0; pointer-events: auto; }
+    .toast p { font-size: 11px; }
+
+    .toast-view {
+      border: 0;
+      padding: 4px 0;
+      background: none;
+      color: var(--lime);
+      white-space: nowrap;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .5px;
+    }
+
+    .toast-close { border: 0; padding: 2px; background: none; color: var(--cream); }
+    .toast-close .icon { width: 15px; height: 15px; }
+
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 150;
+      width: 0;
+      height: 3px;
+      border-radius: 0 3px 3px 0;
+      background: linear-gradient(90deg, var(--ink), #879953, var(--lime));
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      width: 48px;
+      height: 48px;
+      border: 1px solid var(--ink);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      background: var(--cream);
+      transition: all .3s;
+    }
+
+    .back-to-top.show { opacity: 1; pointer-events: auto; transform: none; }
+    .back-to-top:hover { background: var(--lime); }
+
+    .taste-dock {
+      position: fixed;
+      left: 18px;
+      bottom: 18px;
+      z-index: 70;
+    }
+
+    .taste-dock-button {
+      min-height: 39px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      padding: 8px 13px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ink);
+      color: var(--cream);
+      box-shadow: 0 12px 30px rgba(0,0,0,.19);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+      transition: transform .2s, background .2s;
+    }
+
+    .taste-dock-button:hover { transform: translateY(-2px); background: #424a32; }
+    .taste-dock-button .icon { width: 15px; height: 15px; color: var(--lime); }
+
+    .taste-panel {
+      position: absolute;
+      bottom: 49px;
+      left: 0;
+      width: 285px;
+      padding: 20px;
+      border: 1px solid var(--ink);
+      border-radius: 14px;
+      background: var(--paper);
+      box-shadow: 0 24px 55px rgba(0,0,0,.2);
+      transform-origin: bottom left;
+      animation: panel-in .25s var(--ease);
+    }
+
+    .taste-panel h4 { margin: 0 0 4px; font-family: var(--display); font-size: 23px; }
+    .taste-panel > p { margin-bottom: 14px; color: var(--muted); font-size: 10px; line-height: 1.6; }
+
+    .taste-row {
+      padding: 10px 0;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .taste-switch {
+      position: relative;
+      width: 40px;
+      height: 22px;
+      border: 0;
+      border-radius: 999px;
+      background: #c9ccbd;
+      transition: background .2s;
+    }
+
+    .taste-switch::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #fff;
+      transition: left .2s;
+    }
+
+    .taste-switch[aria-checked="true"] { background: #71833b; }
+    .taste-switch[aria-checked="true"]::after { left: 21px; }
+    .taste-range { width: 105px; accent-color: #71833b; }
+
+    .taste-replay {
+      width: 100%;
+      margin-top: 10px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      padding: 10px;
+      background: var(--lime);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .6px;
+    }
+
+    .taste-pointer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 140;
+      width: 28px;
+      height: 28px;
+      border: 1px solid rgba(36,39,31,.42);
+      border-radius: 50%;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate3d(-50%, -50%, 0);
+      transition: width .2s, height .2s, opacity .2s, background .2s;
+      mix-blend-mode: multiply;
+    }
+
+    .taste-pointer.active { width: 44px; height: 44px; background: rgba(221,235,121,.28); opacity: .9; }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(25px);
+      transition:
+        opacity .75s var(--ease) var(--reveal-delay, 0ms),
+        transform .75s var(--ease) var(--reveal-delay, 0ms);
+    }
+
+    [data-reveal="left"] { transform: translateX(-30px); }
+    [data-reveal="right"] { transform: translateX(30px); }
+    [data-reveal="scale"] { transform: scale(.95); }
+    [data-reveal].is-visible { opacity: 1; transform: none; }
+
+    [data-magnetic] {
+      transform: translate3d(var(--mx, 0), var(--my, 0), 0);
+      transition: transform .25s var(--ease);
+    }
+
+    .ecc-ripple {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      transform: scale(0);
+      background: rgba(255,255,255,.34);
+      animation: ecc-ripple .65s ease-out;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .55; transform: scale(1.45); }
+    }
+
+    @keyframes float {
+      0%, 100% { translate: 0 0; }
+      50% { translate: 0 -9px; }
+    }
+
+    @keyframes spin-slow {
+      to { transform: rotate(372deg); }
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; transform: rotate(10deg) scale(1); }
+      50% { opacity: .4; transform: rotate(30deg) scale(.8); }
+    }
+
+    @keyframes ticker {
+      to { transform: translateX(-50%); }
+    }
+
+    @keyframes modal-in {
+      from { opacity: 0; translate: 0 12px; }
+      to { opacity: 1; translate: 0 0; }
+    }
+
+    @keyframes slide-in {
+      from { translate: 100% 0; }
+      to { translate: 0 0; }
+    }
+
+    @keyframes panel-in {
+      from { opacity: 0; transform: scale(.92) translateY(10px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    @keyframes ecc-ripple {
+      to { opacity: 0; transform: scale(2.8); }
+    }
+
+    @media (min-width: 1500px) {
+      .hero-grid { min-height: 810px; }
+      .hero-art { margin-left: 2%; }
+    }
+
+    @media (max-width: 1100px) {
+      .shell { width: calc(100% - 70px); }
+      .nav-links { gap: 20px; margin-left: 0; }
+      .nav-actions { gap: 17px; }
+      .hero h1 { font-size: 8.8vw; }
+      .hero-copy > p { max-width: 330px; font-size: 13px; }
+      .protein-seal { width: 105px; height: 105px; }
+      .protein-seal strong { font-size: 36px; }
+      .protein-seal span { font-size: 8px; }
+      .ingredients-grid { gap: 60px; }
+      .ingredient-photo { min-height: 470px; }
+      .newsletter-inner { gap: 50px; }
+      .newsletter h2 { font-size: 50px; }
+      .footer-links { gap: 45px; }
+    }
+
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .quiz-nav { display: none; }
+      .mobile-toggle { display: block; }
+      .hero-grid { min-height: 610px; padding-block: 44px; }
+      .hero h1 { font-size: 9.3vw; }
+      .hero-copy > p { max-width: 285px; font-size: 12px; }
+      .hero-actions { align-items: flex-start; flex-direction: column; gap: 16px; }
+      .hero-cta { min-width: 220px; }
+      .hero-art { width: 110%; margin-left: -5%; }
+      .social-proof { margin-top: 24px; }
+      .avatars img { width: 30px; height: 30px; }
+      .benefit { font-size: 20px; }
+      .ticker { gap: 22px; }
+      .shop-section { padding-block: 67px; }
+      .section-heading h2 { font-size: 46px; }
+      .product-grid { gap: 17px; }
+      .product-name-row h3 { font-size: 14px; }
+      .product-price { font-size: 12px; }
+      .product-meta { font-size: 9px; }
+      .product-tag { top: 11px; left: 11px; padding: 6px 8px; font-size: 7px; }
+      .ingredients-grid { gap: 40px; }
+      .ingredients-copy h2 { font-size: 46px; }
+      .ingredient-photo { min-height: 430px; }
+      .photo-sticker { top: -19px; right: -18px; width: 91px; height: 91px; }
+      .photo-sticker strong { font-size: 29px; }
+      .photo-caption { right: 14px; bottom: 14px; left: 14px; padding: 13px; }
+      .photo-caption span { font-size: 8px; }
+      .review-card { flex-basis: calc((100% - 23px) / 2); padding: 23px; }
+      .faq-grid { gap: 40px; }
+      .faq-grid h2 { font-size: 46px; }
+      .newsletter-inner { gap: 35px; }
+      .newsletter h2 { font-size: 45px; }
+      .newsletter-spark { width: 42px; height: 42px; }
+      .footer-tagline { display: none; }
+    }
+
+    @media (max-width: 650px) {
+      .shell { width: calc(100% - 40px); }
+      html { scroll-padding-top: 86px; }
+      .announcement { min-height: 30px; gap: 8px; padding-inline: 10px; font-size: 7px; letter-spacing: 1px; }
+      .announcement .icon { width: 10px; height: 10px; }
+      .nav { height: 70px; gap: 15px; }
+      .wordmark { font-size: 33px; letter-spacing: -2.5px; }
+      .nav-actions { gap: 15px; }
+      .bag-button { border: 0; padding: 7px 0; gap: 7px; }
+      .bag-label { display: none; }
+      .bag-button .icon { width: 21px; height: 21px; }
+      .bag-count { width: 18px; height: 18px; min-width: 18px; font-size: 8px; }
+      .mobile-nav .quiz-nav { display: flex; margin-top: 2px; }
+      .hero-grid { grid-template-columns: 1fr; min-height: auto; padding-block: 35px 44px; gap: 29px; }
+      .hero-copy { text-align: center; }
+      .hero-eyebrow { justify-content: center; font-size: 8px; letter-spacing: 1px; }
+      /* Fluid headline keeps "GREAT FEEL." inside narrow screens instead of clipping */
+      .hero h1 { margin-block: 22px; font-size: clamp(52px, calc(19.5vw - 12px), 112px); }
+      .hero-copy > p { max-width: 315px; margin-inline: auto; font-size: 13px; line-height: 1.75; }
+      .hero-actions { align-items: center; margin-top: 23px; }
+      .hero-cta { width: 242px; }
+      .social-proof { justify-content: center; margin-top: 22px; text-align: left; }
+      .avatars img { width: 31px; height: 31px; }
+      .hero-art { width: 100%; max-width: 430px; margin: 0 auto; }
+      .protein-seal { top: 3%; right: 0; width: 91px; height: 91px; }
+      .protein-seal strong { font-size: 31px; }
+      .protein-seal span { font-size: 7px; }
+      .hand-note { left: 16%; font-size: 23px; }
+      .scene-spark { width: 19px; height: 19px; }
+      .ticker { min-height: 59px; gap: 20px; }
+      .benefit { gap: 8px; font-size: 18px; }
+      .benefit .icon { width: 21px; height: 21px; }
+      .shop-section { padding-block: 54px; }
+      .section-heading { display: block; }
+      .section-heading h2 { margin-top: 10px; font-size: clamp(38px, 10vw, 53px); }
+      .section-heading .text-link { margin-top: 20px; }
+      .shop-filters { margin-block: 23px; gap: 7px; overflow-x: auto; scrollbar-width: none; }
+      .shop-filters::-webkit-scrollbar { display: none; }
+      .filter-button { padding: 9px 14px; font-size: 9px; }
+      .product-grid { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; gap: 36px; }
+      .product-media { aspect-ratio: 1.28; }
+      .product-tag { top: 16px; left: 16px; padding: 7px 10px; font-size: 8px; }
+      .product-name-row h3 { font-size: 18px; }
+      .product-price { font-size: 14px; }
+      .product-meta { font-size: 11px; }
+      .add-button { margin-top: 15px; padding: 15px 17px; font-size: 10px; }
+      .peek { opacity: .65; transform: none; font-size: 7px; }
+      .shop-note { text-align: center; font-size: 9px; line-height: 1.5; }
+      .ingredients-section { padding: 52px 0; }
+      .ingredients-grid { grid-template-columns: 1fr; gap: 47px; }
+      .ingredients-copy { order: -1; }
+      .ingredients-copy h2 { font-size: 53px; }
+      .ingredients-intro { max-width: 340px; font-size: 13px; }
+      .ingredient-point h3 { font-size: 12px; }
+      .ingredient-point p { font-size: 11px; }
+      .ingredient-photo { min-height: 350px; margin-right: 10px; }
+      .photo-sticker { top: -19px; right: -10px; }
+      .photo-caption { padding: 16px; }
+      .reviews-section { padding: 55px 0 45px; }
+      .review-top h2 { max-width: 315px; margin-inline: auto; font-size: 45px; }
+      .review-top p { font-size: 10px; }
+      .review-strip { margin-top: 27px; gap: 14px; }
+      .review-card { flex-basis: calc(100% - 24px); padding: 25px; }
+      .review-card blockquote { font-size: 18px; }
+      .faq-section { padding: 13px 0 52px; }
+      .faq-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 39px; }
+      .faq-grid h2 { font-size: 47px; }
+      .faq-grid > div > p { font-size: 11px; }
+      summary { font-size: 11px; }
+      details p { font-size: 11px; }
+      .newsletter { padding: 38px 0; }
+      .newsletter-inner { grid-template-columns: 1fr; gap: 29px; }
+      .newsletter-copy { gap: 20px; }
+      .newsletter h2 { font-size: 50px; }
+      .newsletter-spark { width: 52px; height: 52px; }
+      .footer { padding-top: 38px; }
+      .footer-main { flex-direction: column; gap: 32px; padding-bottom: 34px; }
+      .footer-brand .wordmark { font-size: 61px; }
+      .footer-links { gap: 40px; padding-top: 0; }
+      .footer-bottom { flex-wrap: wrap; font-size: 8px; gap: 13px; }
+      .footer-bottom-links { gap: 18px; }
+      .footer-bottom button { font-size: 8px; }
+      .product-modal-grid { grid-template-columns: 1fr; }
+      .product-modal-art { min-height: 250px; max-height: 270px; }
+      .product-modal-art > svg { width: 91%; }
+      .product-modal-art .mix-art { height: 255px; max-width: 360px; }
+      .product-modal-copy { padding: 28px 25px; }
+      .product-modal-copy h2 { margin: 10px 0; font-size: 37px; }
+      .product-modal-copy > p { font-size: 11px; }
+      .modal-close { top: 12px; right: 12px; width: 34px; height: 34px; }
+      .quiz-content { padding: 42px 25px 30px; }
+      .quiz-content h2 { font-size: 39px; }
+      .quiz-option { padding: 16px; font-size: 12px; }
+      .quiz-content .button { font-size: 10px; padding-inline: 17px; }
+      .info-modal { padding: 44px 25px 30px; }
+      .info-modal h2 { font-size: 37px; }
+      .info-body p { font-size: 12px; }
+      .checkout-modal { padding: 43px 24px 28px; }
+      .form-row { grid-template-columns: 1fr; }
+      .toast { right: 16px; bottom: 16px; padding: 16px; gap: 12px; }
+      .toast p { font-size: 10px; }
+      .toast-view { font-size: 8px; }
+      .taste-dock { left: 12px; bottom: 12px; }
+      .taste-dock-button { width: 39px; padding: 8px; justify-content: center; }
+      .taste-dock-button span { display: none; }
+      .taste-panel { left: 0; width: min(285px, calc(100vw - 24px)); }
+      .back-to-top { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    }
+
+    body.taste-off [data-reveal] { opacity: 1; transform: none; }
+    body.taste-off .ticker { animation: none; }
+
+    /* Motion lab is an internal design tool: hidden from shoppers, opt-in with ?motion=1 */
+    .taste-dock { display: none; }
+    body.motion-lab .taste-dock { display: block; }
+
+    .plugin-note a { text-decoration: underline; text-underline-offset: 3px; }
+    .plugin-note a:hover { color: var(--lime); }
+
+    .shop-noscript {
+      margin-top: 28px;
+      padding: 26px 28px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--paper);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .shop-noscript ul { margin: 12px 0; padding-left: 20px; }
+    .shop-noscript li { margin-bottom: 6px; }
+    .shop-noscript a { text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://goodbar.codedematrixtech.com/#organization",
+        "name": "goodbar.",
+        "url": "https://goodbar.codedematrixtech.com/",
+        "slogan": "A little bar. A lot of good.",
+        "description": "Plant-powered protein bars with 20g of protein per bar, made with real ingredients.",
+        "logo": "https://goodbar.codedematrixtech.com/assets/apple-touch-icon.png",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "CodeDeMatrix Technologies",
+          "url": "https://codedematrixtech.com/"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://goodbar.codedematrixtech.com/#website",
+        "url": "https://goodbar.codedematrixtech.com/",
+        "name": "goodbar.",
+        "publisher": { "@id": "https://goodbar.codedematrixtech.com/#organization" },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "ItemList",
+        "name": "goodbar. flavors",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Product",
+              "name": "Peanut Butter Crunch",
+              "description": "Creamy peanut butter with a crispy bite and 20g of plant protein.",
+              "brand": { "@type": "Brand", "name": "goodbar." },
+              "offers": {
+                "@type": "Offer",
+                "price": "32.00",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Product",
+              "name": "Chocolate Brownie",
+              "description": "Rich cocoa, fudgy texture, and 20g of plant protein.",
+              "brand": { "@type": "Brand", "name": "goodbar." },
+              "offers": {
+                "@type": "Offer",
+                "price": "32.00",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Product",
+              "name": "The Feel-Good Mix",
+              "description": "Twelve bars across all three goodbar. flavors.",
+              "brand": { "@type": "Brand", "name": "goodbar." },
+              "offers": {
+                "@type": "Offer",
+                "price": "34.00",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body data-ecc-universal="installed" data-tasteskill="installed">
+  <script>
+    // Internal motion lab: opt in with ?motion=1, never shown to shoppers.
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("motion") === "1") {
+        document.body.classList.add("motion-lab");
+      }
+    })();
+  </script>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h15m-6-6 6 6-6 6"/>
+      </symbol>
+      <symbol id="i-up-right" viewBox="0 0 24 24">
+        <path d="M6 18 18 6M6 6h12v12"/>
+      </symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24">
+        <path d="M5 7h14l1 14H4L5 7Z"/>
+        <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+      </symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2 2 9.3l6.9-1L12 2Z"/>
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14"/>
+      </symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24">
+        <path d="M5 12h14"/>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18"/>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6"/>
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+      </symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24">
+        <path d="M20 3C10 2 3 7 4 14c1 7 14 9 16-11Z"/>
+        <path d="M4 21 16 8M10 14v-4m0 4h5"/>
+      </symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24">
+        <path d="m13 2-9 12h7l-1 8 10-13h-8l1-7Z"/>
+      </symbol>
+      <symbol id="i-smile" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M8 14c2 3 6 3 8 0M8.5 8.5v1m7-1v1"/>
+      </symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24">
+        <path d="M20.5 5.5a5 5 0 0 0-7 0L12 7l-1.5-1.5a5 5 0 0 0-7 7L12 21l8.5-8.5a5 5 0 0 0 0-7Z"/>
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 48 48">
+        <path d="m24 2 3.5 15.5L40 8 30.5 20.5 46 24l-15.5 3.5L40 40l-12.5-9.5L24 46l-3.5-15.5L8 40l9.5-12.5L2 24l15.5-3.5L8 8l12.5 9.5L24 2Z"/>
+      </symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24">
+        <path d="M2 5h12v12H2V5Zm12 5h4l4 4v3h-8"/>
+        <circle cx="6" cy="18" r="2"/>
+        <circle cx="18" cy="18" r="2"/>
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2"/>
+        <path d="m4 7 8 6 8-6"/>
+      </symbol>
+
+      <linearGradient id="foil-lime" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#c6d86e"/>
+        <stop offset=".06" stop-color="#ecf7a7"/>
+        <stop offset=".15" stop-color="#dfed83"/>
+        <stop offset=".5" stop-color="#dce97a"/>
+        <stop offset=".84" stop-color="#d4e174"/>
+        <stop offset=".95" stop-color="#bdcf62"/>
+        <stop offset="1" stop-color="#e5ef96"/>
+      </linearGradient>
+
+      <linearGradient id="foil-purple" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#b7a1d0"/>
+        <stop offset=".06" stop-color="#e5d5f3"/>
+        <stop offset=".18" stop-color="#ceb9e3"/>
+        <stop offset=".55" stop-color="#cfbae2"/>
+        <stop offset=".84" stop-color="#c4aed9"/>
+        <stop offset=".96" stop-color="#ae98c5"/>
+        <stop offset="1" stop-color="#dbc9ec"/>
+      </linearGradient>
+
+      <linearGradient id="foil-peach" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#df9c79"/>
+        <stop offset=".06" stop-color="#ffcfad"/>
+        <stop offset=".16" stop-color="#f2b18c"/>
+        <stop offset=".55" stop-color="#efad87"/>
+        <stop offset=".84" stop-color="#eaa17c"/>
+        <stop offset=".96" stop-color="#d9916c"/>
+        <stop offset="1" stop-color="#f9c2a0"/>
+      </linearGradient>
+
+      <linearGradient id="foil-shine" x1="0" y1="0" x2="1" y2=".2">
+        <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+        <stop offset=".25" stop-color="#fff" stop-opacity=".08"/>
+        <stop offset=".48" stop-color="#fff" stop-opacity="0"/>
+        <stop offset=".7" stop-color="#fff" stop-opacity=".15"/>
+        <stop offset=".9" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+
+      <path id="wrapper" d="M36 13Q260 2 484 13L513 27L504 38L513 49L504 60L513 71L504 82L513 93L504 104L513 115L504 126L513 137L504 148L513 159L504 170L484 187Q260 198 36 187L6 170L15 159L6 148L15 137L6 126L15 115L6 104L15 93L6 82L15 71L6 60L15 49L6 38L36 13Z"/>
+
+      <g id="wrapper-finishing">
+        <use href="#wrapper" fill="url(#foil-shine)"/>
+        <g fill="none" stroke="#313224" stroke-opacity=".14" stroke-width="1">
+          <path d="M22 17v167M26 17v167M30 17v167M34 16v168M38 16v168M482 17v167M486 17v167M490 17v167M494 17v167M498 17v167"/>
+          <path d="M42 17Q250 10 477 17M42 184Q250 190 477 184"/>
+        </g>
+        <path d="M45 22Q270 16 476 22" fill="none" stroke="white" stroke-opacity=".45" stroke-width="2"/>
+        <path d="m40 22 9 25-6 28m435-53-8 24 7 31M40 182l11-26-5-21m430 47-9-24 6-20" stroke="#fff" stroke-opacity=".15" stroke-width="1.5" fill="none"/>
+      </g>
+
+      <g id="wrapper-copy" fill="#272a21" font-family="'DM Sans',sans-serif">
+        <text x="63" y="45" font-size="8.3" font-weight="700" letter-spacing="1.45">PLANT-POWERED. PEOPLE-APPROVED.</text>
+        <text x="58" y="116" font-size="76" font-weight="900" letter-spacing="-5">goodbar.</text>
+        <circle cx="431" cy="88" r="32" stroke="#272a21" stroke-width="1" fill="none"/>
+        <text x="431" y="91" font-family="'Barlow Condensed',sans-serif" font-size="36" font-weight="800" text-anchor="middle">20g</text>
+        <text x="431" y="106" font-size="7" font-weight="800" letter-spacing="1" text-anchor="middle">PROTEIN</text>
+        <text x="64" y="171" font-size="7.4" letter-spacing="1.2" font-weight="600">THE FEEL-GOOD PROTEIN BAR</text>
+        <text x="454" y="171" font-size="7.5" font-weight="500" text-anchor="end">60g / 2.1 OZ</text>
+        <path d="M402 148c1-10 9-15 20-14-1 12-7 19-16 17m-3 4 13-15" fill="none" stroke="#272a21" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+
+      <symbol id="bar-peanut" viewBox="0 0 520 200">
+        <use href="#wrapper" fill="url(#foil-lime)"/>
+        <use href="#wrapper-finishing"/>
+        <use href="#wrapper-copy"/>
+        <text x="64" y="148" fill="#272a21" font-family="'Barlow Condensed',sans-serif" font-size="24" font-weight="700" letter-spacing=".7">PEANUT BUTTER CRUNCH</text>
+      </symbol>
+
+      <symbol id="bar-chocolate" viewBox="0 0 520 200">
+        <use href="#wrapper" fill="url(#foil-purple)"/>
+        <use href="#wrapper-finishing"/>
+        <use href="#wrapper-copy"/>
+        <text x="64" y="148" fill="#272a21" font-family="'Barlow Condensed',sans-serif" font-size="24" font-weight="700" letter-spacing=".7">CHOCOLATE BROWNIE</text>
+      </symbol>
+
+      <symbol id="bar-caramel" viewBox="0 0 520 200">
+        <use href="#wrapper" fill="url(#foil-peach)"/>
+        <use href="#wrapper-finishing"/>
+        <use href="#wrapper-copy"/>
+        <text x="64" y="148" fill="#272a21" font-family="'Barlow Condensed',sans-serif" font-size="24" font-weight="700" letter-spacing=".7">SALTED CARAMEL</text>
+      </symbol>
+
+      <symbol id="chocolate-bite" viewBox="0 0 100 100">
+        <path d="m11 28 55-15 23 21-3 43-54 16L12 73Z" fill="#432b22"/>
+        <path d="m11 28 21 20 57-14-23-21Z" fill="#79503a"/>
+        <path d="m32 48 57-14-3 43-54 16Z" fill="#583727"/>
+        <path d="M11 28l21 20v45L12 73Z" fill="#35251e"/>
+        <path d="m19 28 47-11 15 15-47 12Z" fill="#8b5b41"/>
+        <path d="m23 29 14-4 12 12-14 4Zm20-6 14-4 12 12-14 4Z" fill="#6b4432"/>
+        <path d="m39 52 13-3-1 32-13 4Zm20-5 13-3-1 31-13 4Z" fill="#4d2f23"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="scroll-progress" id="ecc-progress" aria-hidden="true"></div>
+
+  <div class="announcement">
+    <svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg>
+    <span>FREE SHIPPING ON $50+ &nbsp; · &nbsp; A LITTLE GOOD, ON US. &nbsp; · &nbsp; SMALL BATCH, BIG FEELING</span>
+    <svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg>
+  </div>
+
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="wordmark" href="#" aria-label="goodbar home">goodbar.</a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#shop">Shop the bars</a>
+        <a href="#ingredients">Why goodbar?</a>
+        <a href="#reviews">The good word</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="quiz-nav" type="button" data-open-quiz data-ripple>
+          Find your flavor
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-up-right"></use></svg>
+        </button>
+
+        <button class="bag-button" type="button" data-open-cart aria-label="Open shopping bag">
+          <svg class="icon" aria-hidden="true"><use href="#i-bag"></use></svg>
+          <span class="bag-label">Bag</span>
+          <span class="bag-count" aria-live="polite">0</span>
+        </button>
+
+        <button class="mobile-toggle" id="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#shop">Shop the bars</a>
+      <a href="#ingredients">Why goodbar?</a>
+      <a href="#reviews">The good word</a>
+      <button class="quiz-nav" type="button" data-open-quiz>
+        Find your flavor
+        <svg class="icon icon-sm" aria-hidden="true"><use href="#i-up-right"></use></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy" data-reveal>
+          <div class="hero-eyebrow">
+            <span></span>
+            A BETTER KIND OF PICK-ME-UP
+          </div>
+
+          <h1 class="display" id="hero-title">
+            <span>GOOD FUEL.</span>
+            <span>GREAT FEEL.</span>
+          </h1>
+
+          <p>Big flavor. Real ingredients. 20g of plant-powered protein. Meet the little bar that makes your everyday a little better.</p>
+
+          <div class="hero-actions">
+            <a class="button hero-cta" href="#shop" data-magnetic data-ripple>
+              Shop the good stuff
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+          </div>
+
+          <div class="social-proof">
+            <div class="avatars" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=faces&auto=format&q=75" alt="" width="35" height="35">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=faces&auto=format&q=75" alt="" width="35" height="35">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=80&h=80&fit=crop&crop=faces&auto=format&q=75" alt="" width="35" height="35">
+            </div>
+
+            <div>
+              <div class="rating-stars" role="img" aria-label="Rated 4.9 out of 5">
+                <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+                <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+                <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+                <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+                <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+              </div>
+              <p><strong>4.9/5</strong> from 2,000+ happy snackers</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art" data-parallax=".035" role="img" aria-label="goodbar protein bars in three delicious flavors">
+          <div class="scene-disc"></div>
+          <div class="scene-orbit"></div>
+
+          <svg class="hero-pack pack-back" viewBox="0 0 520 200" aria-hidden="true">
+            <use href="#bar-chocolate"></use>
+          </svg>
+
+          <svg class="hero-pack pack-mid" viewBox="0 0 520 200" aria-hidden="true">
+            <use href="#bar-caramel"></use>
+          </svg>
+
+          <svg class="hero-pack pack-front" viewBox="0 0 520 200" aria-hidden="true">
+            <use href="#bar-peanut"></use>
+          </svg>
+
+          <div class="protein-seal" aria-hidden="true">
+            <strong>20G</strong>
+            <span>PLANT<br>PROTEIN</span>
+          </div>
+
+          <svg class="cocoa-bite one" viewBox="0 0 100 100" aria-hidden="true">
+            <use href="#chocolate-bite"></use>
+          </svg>
+
+          <svg class="cocoa-bite two" viewBox="0 0 100 100" aria-hidden="true">
+            <use href="#chocolate-bite"></use>
+          </svg>
+
+          <svg class="icon scene-spark" aria-hidden="true"><use href="#i-spark"></use></svg>
+          <svg class="icon scene-spark small" aria-hidden="true"><use href="#i-spark"></use></svg>
+          <span class="scene-crumb"></span>
+          <span class="scene-crumb second"></span>
+
+          <div class="hand-note" aria-hidden="true">
+            your snack drawer<br>called. it wants these.
+          </div>
+
+          <svg class="hand-arrow" viewBox="0 0 90 60" fill="none" aria-hidden="true">
+            <path d="M5 48C52 66 82 30 69 7m0 0-3 14M69 7l12 9" stroke="#444a35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="The goodbar promise">
+      <div class="ticker" id="benefits-track">
+        <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg>100% PLANT-BASED</div>
+        <span class="benefit-divider"></span>
+        <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg>20G OF PROTEIN</div>
+        <span class="benefit-divider"></span>
+        <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>NO WEIRD STUFF</div>
+        <span class="benefit-divider"></span>
+        <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-smile"></use></svg>SERIOUSLY DELICIOUS</div>
+        <span class="benefit-divider"></span>
+        <div class="benefit"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>ALL GOOD VIBES</div>
+        <span class="benefit-divider"></span>
+        <div aria-hidden="true">
+          <div class="benefit"><svg class="icon"><use href="#i-leaf"></use></svg>100% PLANT-BASED</div>
+          <span class="benefit-divider"></span>
+          <div class="benefit"><svg class="icon"><use href="#i-bolt"></use></svg>20G OF PROTEIN</div>
+          <span class="benefit-divider"></span>
+          <div class="benefit"><svg class="icon"><use href="#i-check"></use></svg>NO WEIRD STUFF</div>
+          <span class="benefit-divider"></span>
+          <div class="benefit"><svg class="icon"><use href="#i-smile"></use></svg>SERIOUSLY DELICIOUS</div>
+          <span class="benefit-divider"></span>
+          <div class="benefit"><svg class="icon"><use href="#i-heart"></use></svg>ALL GOOD VIBES</div>
+          <span class="benefit-divider"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop" aria-labelledby="shop-title">
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <div>
+            <p class="eyebrow">YOUR NEW SNACK OBSESSION</p>
+            <h2 class="display" id="shop-title">NOT YOUR AVERAGE BAR.</h2>
+          </div>
+          <button class="text-link" type="button" data-open-quiz>
+            Meet your perfect match
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-up-right"></use></svg>
+          </button>
+        </div>
+
+        <div class="shop-filters" data-reveal role="group" aria-label="Filter products">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All the good stuff</button>
+          <button class="filter-button" type="button" data-filter="single" aria-pressed="false">Single flavors</button>
+          <button class="filter-button" type="button" data-filter="mix" aria-pressed="false">Variety packs</button>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+        <noscript>
+          <div class="shop-noscript">
+            <p><strong>JavaScript is off, so the shopper is taking a nap.</strong> The menu is still open though:</p>
+            <ul>
+              <li><strong>Peanut Butter Crunch</strong> — 12 bars, $32. Creamy peanut butter, crispy bite, 20g plant protein.</li>
+              <li><strong>Chocolate Brownie</strong> — 12 bars, $32. Rich cocoa, fudgy texture, 20g plant protein.</li>
+              <li><strong>The Feel-Good Mix</strong> — 12 bars, $34. Four of each flavor, zero tough decisions.</li>
+            </ul>
+            <p>Enable JavaScript for the full cart, flavor quiz, and checkout demo — or email <a href="mailto:hello@goodbar.com">hello@goodbar.com</a>.</p>
+          </div>
+        </noscript>
+
+        <p class="shop-note">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-truck"></use></svg>
+          Free shipping on orders $50+ <span aria-hidden="true">&nbsp; · &nbsp;</span> Good mood, delivered.
+        </p>
+      </div>
+    </section>
+
+    <section class="ingredients-section" id="ingredients" aria-labelledby="ingredients-title">
+      <div class="shell ingredients-grid">
+        <div class="ingredient-photo" data-reveal="left">
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1100&q=88" alt="Rich chocolate brownies made with real cocoa" loading="lazy" width="640" height="700">
+          <div class="photo-sticker" aria-hidden="true">
+            <span>REAL FOOD.</span>
+            <strong>REAL GOOD.</strong>
+            <span>FULL STOP.</span>
+          </div>
+          <div class="photo-caption">
+            <span>LESS LAB COAT. MORE KITCHEN.</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+          </div>
+        </div>
+
+        <div class="ingredients-copy" data-reveal="right">
+          <p class="eyebrow">GOOD ON THE INSIDE, TOO.</p>
+          <h2 class="display" id="ingredients-title">ALL THE GOOD.<br>NONE OF THE<br>WHAT-IS-THAT?</h2>
+          <p class="ingredients-intro">We believe feeling good should taste good. So we made a bar with ingredients you know, and a flavor you won't forget.</p>
+
+          <div class="ingredient-points">
+            <div class="ingredient-point">
+              <div class="ingredient-icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg></div>
+              <div>
+                <h3>Plant power. Big time.</h3>
+                <p>20g of protein from peas and brown rice.</p>
+              </div>
+            </div>
+
+            <div class="ingredient-point">
+              <div class="ingredient-icon"><svg class="icon" aria-hidden="true"><use href="#i-smile"></use></svg></div>
+              <div>
+                <h3>Sweet spot, found.</h3>
+                <p>Just 4g of sugar. Every bit of the flavor.</p>
+              </div>
+            </div>
+
+            <div class="ingredient-point">
+              <div class="ingredient-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></div>
+              <div>
+                <h3>Nothing weird. Promise.</h3>
+                <p>No artificial flavors, colors, or preservatives.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ingredient-metrics" data-reveal>
+            <div><strong data-count="20">0</strong><span>Grams of<br>plant protein</span></div>
+            <div><strong data-count="4">0</strong><span>Grams of<br>sugar</span></div>
+            <div><strong data-count="0">0</strong><span>Artificial<br>anything</span></div>
+          </div>
+
+          <button class="text-link" type="button" data-info="ingredients">
+            A closer look at the good stuff
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-up-right"></use></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews" aria-labelledby="reviews-title">
+      <div class="shell">
+        <div class="review-top" data-reveal>
+          <div class="rating-stars" role="img" aria-label="Five stars">
+            <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+            <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+            <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+            <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+            <svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>
+          </div>
+          <h2 class="display" id="reviews-title">GOOD BARS. BETTER COMPANY.</h2>
+          <p>Real people. Really into their snacks.</p>
+        </div>
+
+        <div class="review-strip" id="review-strip" tabindex="0" aria-label="Customer reviews"></div>
+
+        <div class="review-controls">
+          <button class="icon-button" id="review-prev" type="button" aria-label="Previous reviews" data-magnetic>
+            <svg class="icon icon-flip-x" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+          <button class="icon-button" id="review-next" type="button" aria-label="Next reviews" data-magnetic>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="shell faq-grid">
+        <div data-reveal="left">
+          <p class="eyebrow">A LITTLE FOOD FOR THOUGHT</p>
+          <h2 class="display" id="faq-title">GOOD QUESTIONS.</h2>
+          <p>Because you should know what you're getting into.<br>Especially when it's your new favorite snack.</p>
+        </div>
+
+        <div class="faq-list" data-reveal="right">
+          <details>
+            <summary>Are goodbars really 100% plant-based?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Every last bite. Our protein comes from peas and brown rice, and all three flavors are made without dairy, eggs, or other animal-derived ingredients.</p>
+          </details>
+          <details>
+            <summary>What's inside the variety pack?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>A little bit of everything: four Peanut Butter Crunch, four Chocolate Brownie, and four Salted Caramel bars. That's 12 chances to find your favorite.</p>
+          </details>
+          <details>
+            <summary>Do your bars contain nuts or other allergens?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Peanut Butter Crunch contains peanuts. All flavors are made in a facility that also handles peanuts, tree nuts, soy, milk, and wheat. Always check the packaging for full ingredient and allergen information.</p>
+          </details>
+          <details>
+            <summary>When will my good stuff arrive?<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <p>Standard delivery takes 3–5 business days within the contiguous United States. Shipping is $5.95, or free when your order reaches $50. This storefront is a demonstration and does not fulfill real orders.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <div class="shell newsletter-inner">
+        <div class="newsletter-copy" data-reveal="left">
+          <svg class="icon newsletter-spark" aria-hidden="true"><use href="#i-spark"></use></svg>
+          <h2 class="display" id="newsletter-title">MORE GOOD.<br>IN YOUR INBOX.</h2>
+        </div>
+
+        <form class="newsletter-form" id="newsletter-form" data-reveal="right">
+          <label for="newsletter-email">Fresh flavors. Little perks. Only the good stuff.</label>
+          <div class="email-field">
+            <input type="email" id="newsletter-email" name="email" placeholder="Your email goes here" required autocomplete="email" aria-describedby="newsletter-status">
+            <button type="submit" aria-label="Sign up for the newsletter" data-ripple>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+          </div>
+          <p class="newsletter-fineprint" id="newsletter-status" role="status">Good vibes only. No spam, no funny business.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="wordmark" href="#" aria-label="goodbar home">goodbar.</a>
+          <p>A little bar. A lot of good.</p>
+          <p class="plugin-note">✦ BUILT BY <a href="https://codedematrixtech.com" target="_blank" rel="noopener">CODEDEMATRIX TECHNOLOGIES</a></p>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h3>GET THE GOOD STUFF</h3>
+            <a href="#shop">Shop all bars</a>
+            <button type="button" data-filter-link="mix">The variety pack</button>
+            <button type="button" data-open-quiz>Find your flavor</button>
+          </div>
+          <div>
+            <h3>A LITTLE MORE GOOD</h3>
+            <button type="button" data-info="story">Our story</button>
+            <a href="#ingredients">Our ingredients</a>
+            <a href="#faq">Good questions</a>
+            <button type="button" data-info="shipping">Shipping &amp; returns</button>
+          </div>
+        </div>
+
+        <div class="footer-tagline">made for real life.<br>&amp; all the good in it.</div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> goodbar. All good things reserved.</span>
+        <div class="footer-bottom-links">
+          <button type="button" data-info="privacy">Privacy policy</button>
+          <button type="button" data-info="terms">Terms of use</button>
+          <span>PLANT-POWERED. PEOPLE-APPROVED.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="product-dialog" aria-label="Product details">
+    <button class="icon-button modal-close" type="button" data-close aria-label="Close product details">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <div id="product-dialog-content"></div>
+  </dialog>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-heading">
+      <h2 id="cart-title">YOUR BAG OF GOOD.</h2>
+      <button class="icon-button" type="button" data-close aria-label="Close bag">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+
+    <div class="cart-shipping">
+      <p id="shipping-message">You're $50 away from free shipping.</p>
+      <div class="shipping-progress"><span id="shipping-progress"></span></div>
+    </div>
+
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-bottom">
+      <div class="cart-subtotal"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+      <p>Shipping calculated at checkout. All prices in USD.</p>
+      <button class="button" id="checkout-button" type="button" disabled>
+        Checkout
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+      </button>
+      <button class="cart-continue" type="button" data-close>Keep the good times going</button>
+    </div>
+  </dialog>
+
+  <dialog class="modal quiz-modal" id="quiz-dialog" aria-label="Find your flavor quiz">
+    <button class="icon-button modal-close" type="button" data-close aria-label="Close flavor quiz">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <div class="quiz-content" id="quiz-content"></div>
+  </dialog>
+
+  <dialog class="modal info-modal" id="info-dialog" aria-labelledby="info-title">
+    <button class="icon-button modal-close" type="button" data-close aria-label="Close information">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <p class="eyebrow">A LITTLE MORE GOODBAR.</p>
+    <h2 id="info-title">A little more goodbar.</h2>
+    <div class="info-body" id="info-body"></div>
+  </dialog>
+
+  <dialog class="modal checkout-modal" id="checkout-dialog" aria-label="Demo checkout">
+    <button class="icon-button modal-close" type="button" data-close aria-label="Close checkout">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <div id="checkout-content"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <p id="toast-message"></p>
+    <button class="toast-view" type="button" data-open-cart>VIEW BAG ↗</button>
+    <button class="toast-close" id="toast-close" type="button" aria-label="Dismiss notification">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+    <svg class="icon icon-rotate-90" aria-hidden="true"><use href="#i-arrow"></use></svg>
+  </button>
+
+  <div class="taste-dock" id="taste-dock">
+    <div class="taste-panel" id="taste-panel" hidden>
+      <h4>MOTION TASTE</h4>
+      <p>ECC Universal components and TasteSkill motion are installed and active.</p>
+
+      <div class="taste-row">
+        <span>Motion engine</span>
+        <button class="taste-switch" id="taste-toggle" type="button" role="switch" aria-checked="true" aria-label="Toggle motion"></button>
+      </div>
+
+      <div class="taste-row">
+        <span>Intensity</span>
+        <input class="taste-range" id="taste-intensity" type="range" min="0.3" max="1.6" step="0.1" value="1" aria-label="Motion intensity">
+      </div>
+
+      <div class="taste-row">
+        <span>Pointer aura</span>
+        <button class="taste-switch" id="taste-cursor-toggle" type="button" role="switch" aria-checked="true" aria-label="Toggle pointer aura"></button>
+      </div>
+
+      <button class="taste-replay" id="taste-replay" type="button">REPLAY INTRO</button>
+    </div>
+
+    <button class="taste-dock-button" id="taste-dock-toggle" type="button" aria-label="Open motion settings" aria-expanded="false">
+      <svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg>
+      <span>TasteSkill</span>
+    </button>
+  </div>
+
+  <!-- No third-party JavaScript: motion uses the Web Animations API and IntersectionObserver. -->
+
+  <!-- ECC Universal plugin — embedded dependency-free production runtime -->
+  <script id="ecc-universal-runtime" data-plugin="ecc-universal" data-version="1.0.0">
+    (function () {
+      "use strict";
+
+      class ECCUniversal {
+        constructor() {
+          this.reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          this.progressBound = false;
+          this.dialogsBound = false;
+        }
+
+        init(root = document) {
+          this.refresh(root);
+          this.initProgress();
+          this.initDialogBehavior();
+          return this;
+        }
+
+        refresh(root = document) {
+          this.bindAnchors(root);
+          this.bindRipples(root);
+          this.bindMagnetics(root);
+        }
+
+        bindAnchors(root) {
+          root.querySelectorAll('a[href^="#"]:not([data-ecc-anchor])').forEach((link) => {
+            link.dataset.eccAnchor = "1";
+            link.addEventListener("click", (event) => {
+              const selector = link.getAttribute("href");
+              if (!selector || selector.length < 2) return;
+              const target = document.querySelector(selector);
+              if (!target) return;
+              event.preventDefault();
+              target.scrollIntoView({
+                behavior: this.reducedMotion ? "auto" : "smooth",
+                block: "start"
+              });
+            });
+          });
+        }
+
+        bindRipples(root) {
+          root.querySelectorAll("[data-ripple]:not([data-ecc-ripple])").forEach((button) => {
+            button.dataset.eccRipple = "1";
+            if (getComputedStyle(button).position === "static") button.style.position = "relative";
+            button.style.overflow = "hidden";
+            button.addEventListener("pointerdown", (event) => {
+              if (this.reducedMotion) return;
+              const rect = button.getBoundingClientRect();
+              const size = Math.max(rect.width, rect.height);
+              const ripple = document.createElement("span");
+              ripple.className = "ecc-ripple";
+              ripple.style.width = ripple.style.height = size + "px";
+              ripple.style.left = event.clientX - rect.left - size / 2 + "px";
+              ripple.style.top = event.clientY - rect.top - size / 2 + "px";
+              button.appendChild(ripple);
+              ripple.addEventListener("animationend", () => ripple.remove(), { once: true });
+            });
+          });
+        }
+
+        bindMagnetics(root) {
+          if (this.reducedMotion || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+          root.querySelectorAll("[data-magnetic]:not([data-ecc-magnetic])").forEach((element) => {
+            element.dataset.eccMagnetic = "1";
+            element.addEventListener("pointermove", (event) => {
+              const rect = element.getBoundingClientRect();
+              const x = (event.clientX - rect.left - rect.width / 2) / rect.width;
+              const y = (event.clientY - rect.top - rect.height / 2) / rect.height;
+              element.style.setProperty("--mx", x * 8 + "px");
+              element.style.setProperty("--my", y * 5 + "px");
+            });
+            element.addEventListener("pointerleave", () => {
+              element.style.setProperty("--mx", "0px");
+              element.style.setProperty("--my", "0px");
+            });
+          });
+        }
+
+        initProgress() {
+          if (this.progressBound) return;
+          this.progressBound = true;
+
+          const progress = document.getElementById("ecc-progress");
+          const topButton = document.getElementById("back-to-top");
+
+          const update = () => {
+            const root = document.documentElement;
+            const max = root.scrollHeight - root.clientHeight || 1;
+            const percent = Math.min(100, Math.max(0, root.scrollTop / max * 100));
+            if (progress) progress.style.width = percent + "%";
+            if (topButton) topButton.classList.toggle("show", root.scrollTop > 620);
+          };
+
+          window.addEventListener("scroll", update, { passive: true });
+          window.addEventListener("resize", update);
+          topButton?.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: this.reducedMotion ? "auto" : "smooth" });
+          });
+          update();
+        }
+
+        initDialogBehavior() {
+          if (this.dialogsBound) return;
+          this.dialogsBound = true;
+
+          document.querySelectorAll("dialog").forEach((dialog) => {
+            dialog.addEventListener("close", () => {
+              if (!document.querySelector("dialog[open]")) document.body.classList.remove("dialog-open");
+            });
+
+            dialog.addEventListener("click", (event) => {
+              if (event.target !== dialog) return;
+              const rect = dialog.getBoundingClientRect();
+              const outside =
+                event.clientX < rect.left ||
+                event.clientX > rect.right ||
+                event.clientY < rect.top ||
+                event.clientY > rect.bottom;
+              if (outside) dialog.close();
+            });
+          });
+        }
+      }
+
+      window.ECC = window.ECC || {};
+      window.ECC.Universal = new ECCUniversal();
+      window.ECC_UNIVERSAL_VERSION = "1.0.0";
+
+      const boot = () => window.ECC.Universal.init();
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+      else boot();
+    })();
+  </script>
+
+  <!-- TasteSkill plugin — embedded animation and component enhancement runtime -->
+  <script id="tasteskill-runtime" data-plugin="tasteskill" data-version="1.0.0">
+    (function () {
+      "use strict";
+
+      class TasteSkill {
+        constructor() {
+          this.enabled = true;
+          this.intensity = 1;
+          this.cursor = true;
+          this.revealObserver = null;
+          this.countObserver = null;
+          this.pointer = null;
+          this.pointerX = 0;
+          this.pointerY = 0;
+          this.pointerFrame = null;
+          this.reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        }
+
+        init(root = document) {
+          this.refresh(root);
+          this.initParallax();
+          this.initPointer();
+          return this;
+        }
+
+        refresh(root = document) {
+          this.observeReveals(root);
+          this.observeCounts(root);
+          this.bindTilt(root);
+          this.applyState();
+        }
+
+        observeReveals(root) {
+          if (!this.revealObserver) {
+            this.revealObserver = new IntersectionObserver((entries) => {
+              entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add("is-visible");
+                this.revealObserver.unobserve(entry.target);
+              });
+            }, { threshold: 0.12, rootMargin: "0px 0px -6%" });
+          }
+
+          root.querySelectorAll("[data-reveal]:not([data-taste-reveal])").forEach((element, index) => {
+            element.dataset.tasteReveal = "1";
+            if (!element.style.getPropertyValue("--reveal-delay")) {
+              const delay = Number(element.dataset.delay || (index % 4) * 55);
+              element.style.setProperty("--reveal-delay", delay + "ms");
+            }
+            if (!this.enabled || this.reducedMotion) {
+              element.classList.add("is-visible");
+            } else {
+              this.revealObserver.observe(element);
+            }
+          });
+        }
+
+        observeCounts(root) {
+          if (!this.countObserver) {
+            this.countObserver = new IntersectionObserver((entries) => {
+              entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                const element = entry.target;
+                const target = Number(element.dataset.count || 0);
+                const suffix = element.dataset.suffix || "";
+                const duration = 900 + target * 12;
+
+                if (this.reducedMotion || !this.enabled || target === 0) {
+                  element.textContent = target + suffix;
+                } else {
+                  const started = performance.now();
+                  const tick = (now) => {
+                    const progress = Math.min(1, (now - started) / duration);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    element.textContent = Math.round(target * eased) + suffix;
+                    if (progress < 1) requestAnimationFrame(tick);
+                  };
+                  requestAnimationFrame(tick);
+                }
+                this.countObserver.unobserve(element);
+              });
+            }, { threshold: 0.45 });
+          }
+
+          root.querySelectorAll("[data-count]:not([data-taste-count])").forEach((element) => {
+            element.dataset.tasteCount = "1";
+            this.countObserver.observe(element);
+          });
+        }
+
+        bindTilt(root) {
+          if (this.reducedMotion || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+          root.querySelectorAll(".product-media:not([data-taste-tilt])").forEach((element) => {
+            element.dataset.tasteTilt = "1";
+            element.addEventListener("pointermove", (event) => {
+              if (!this.enabled) return;
+              const rect = element.getBoundingClientRect();
+              const x = (event.clientX - rect.left) / rect.width - .5;
+              const y = (event.clientY - rect.top) / rect.height - .5;
+              element.style.setProperty("--ry", x * 7 * this.intensity + "deg");
+              element.style.setProperty("--rx", y * -7 * this.intensity + "deg");
+              element.style.setProperty("--lift", "-4px");
+            });
+            element.addEventListener("pointerleave", () => {
+              element.style.setProperty("--ry", "0deg");
+              element.style.setProperty("--rx", "0deg");
+              element.style.setProperty("--lift", "0px");
+            });
+          });
+        }
+
+        initParallax() {
+          if (this.parallaxBound) return;
+          this.parallaxBound = true;
+
+          let ticking = false;
+          const update = () => {
+            if (!this.enabled) return;
+            document.querySelectorAll("[data-parallax]").forEach((element) => {
+              const rect = element.getBoundingClientRect();
+              const center = rect.top + rect.height / 2;
+              const distance = center - window.innerHeight / 2;
+              const speed = Number(element.dataset.parallax || .03);
+              element.style.setProperty("--ty", distance * speed * this.intensity + "px");
+            });
+            ticking = false;
+          };
+
+          window.addEventListener("scroll", () => {
+            if (!ticking) {
+              ticking = true;
+              requestAnimationFrame(update);
+            }
+          }, { passive: true });
+
+          window.addEventListener("resize", update);
+          update();
+        }
+
+        initPointer() {
+          if (!this.cursor || this.reducedMotion || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+          if (this.pointer) return;
+
+          this.pointer = document.createElement("div");
+          this.pointer.className = "taste-pointer";
+          this.pointer.setAttribute("aria-hidden", "true");
+          document.body.appendChild(this.pointer);
+
+          window.addEventListener("pointermove", (event) => {
+            this.pointerX = event.clientX;
+            this.pointerY = event.clientY;
+            if (!this.pointerFrame) {
+              this.pointerFrame = requestAnimationFrame(() => {
+                this.pointer.style.transform = `translate3d(${this.pointerX}px, ${this.pointerY}px, 0) translate(-50%, -50%)`;
+                this.pointerFrame = null;
+              });
+            }
+          }, { passive: true });
+
+          document.addEventListener("pointerover", (event) => {
+            if (event.target.closest("a, button, summary, .product-media")) this.pointer?.classList.add("active");
+          });
+
+          document.addEventListener("pointerout", (event) => {
+            if (event.target.closest("a, button, summary, .product-media")) this.pointer?.classList.remove("active");
+          });
+        }
+
+        setEnabled(enabled) {
+          this.enabled = enabled;
+          this.applyState();
+        }
+
+        setIntensity(value) {
+          this.intensity = Math.max(.3, Number(value) || 1);
+          document.documentElement.style.setProperty("--motion-intensity", this.intensity);
+        }
+
+        setCursor(enabled) {
+          this.cursor = enabled;
+          if (this.pointer) this.pointer.style.display = enabled ? "block" : "none";
+        }
+
+        applyState() {
+          document.body.classList.toggle("taste-off", !this.enabled);
+          if (!this.enabled) {
+            document.querySelectorAll("[data-reveal]").forEach((element) => element.classList.add("is-visible"));
+          }
+        }
+
+        replay() {
+          const hero = document.querySelector(".hero");
+          if (!hero) return;
+          hero.classList.remove("is-replaying");
+          void hero.offsetWidth;
+          hero.classList.add("is-replaying");
+          setTimeout(() => hero.classList.remove("is-replaying"), 900);
+        }
+      }
+
+      window.TasteSkill = new TasteSkill();
+      window.TASTESKILL_VERSION = "1.0.0";
+
+      const boot = () => window.TasteSkill.init();
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+      else boot();
+    })();
+  </script>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const $ = (selector, root = document) => root.querySelector(selector);
+      const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+      const icon = (id, extra = "") => `<svg class="icon ${extra}" aria-hidden="true"><use href="#i-${id}"></use></svg>`;
+      const stars = () => `<div class="rating-stars" role="img" aria-label="Five stars">${Array.from({ length: 5 }, () => icon("star")).join("")}</div>`;
+      const pack = (id, extra = "") => `<svg class="${extra}" viewBox="0 0 520 200" aria-hidden="true"><use href="#bar-${id}"></use></svg>`;
+      const money = (value) => new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency: "USD"
+      }).format(value);
+
+      const products = [
+        {
+          id: "peanut",
+          name: "Peanut Butter Crunch",
+          price: 32,
+          color: "#e7ebce",
+          symbol: "peanut",
+          category: "single",
+          tag: "THE CROWD FAVORITE",
+          reviews: 842,
+          description: "Creamy peanut butter meets a satisfyingly crispy bite. A little salty, a little sweet, and a whole lot of your new favorite thing.",
+          ingredients: "Peanut butter, pea protein, brown rice protein, chicory root fiber, cocoa butter, peanuts, tapioca syrup, sea salt, natural vanilla."
+        },
+        {
+          id: "chocolate",
+          name: "Chocolate Brownie",
+          price: 32,
+          color: "#e7deee",
+          symbol: "chocolate",
+          category: "single",
+          tag: "CHOCOLATE, UPGRADED",
+          reviews: 716,
+          description: "Rich cocoa. Soft, fudgy goodness. All the brownie energy, with 20g of plant protein to keep your day feeling good.",
+          ingredients: "Pea protein, brown rice protein, almond butter, chicory root fiber, cocoa powder, cocoa butter, tapioca syrup, sea salt, natural vanilla."
+        },
+        {
+          id: "mix",
+          name: "The Feel-Good Mix",
+          price: 34,
+          color: "#f0d9c8",
+          symbol: "caramel",
+          category: "mix",
+          tag: "WHY PICK JUST ONE?",
+          reviews: 528,
+          description: "Meet the whole goodbar family. Four Peanut Butter Crunch, four Chocolate Brownie, and four Salted Caramel bars. All good. Zero tough decisions.",
+          ingredients: "Includes Peanut Butter Crunch, Chocolate Brownie, and Salted Caramel. Ingredients vary by flavor. Contains peanuts and almonds; see individual wrappers for full details."
+        }
+      ];
+
+      const getProduct = (id) => products.find((product) => product.id === id);
+
+      const readStorage = (key) => {
+        try {
+          return JSON.parse(localStorage.getItem(key));
+        } catch {
+          return null;
+        }
+      };
+
+      const writeStorage = (key, value) => {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch {
+          // Storage may be unavailable in privacy-restricted contexts.
+        }
+      };
+
+      let cart = [];
+      const savedCart = readStorage("goodbar-cart");
+
+      if (Array.isArray(savedCart)) {
+        savedCart.forEach((item) => {
+          if (!item || !getProduct(item.id)) return;
+          const quantity = Math.min(99, Math.max(0, Math.floor(Number(item.qty) || 0)));
+          if (!quantity) return;
+          const existing = cart.find((entry) => entry.id === item.id);
+          if (existing) existing.qty = Math.min(99, existing.qty + quantity);
+          else cart.push({ id: item.id, qty: quantity });
+        });
+      }
+
+      let activeProduct = null;
+      let productQuantity = 1;
+      let quizStep = 0;
+      let quizAnswers = [];
+      let toastTimer;
+
+      function mixArt(extra = "") {
+        return `<div class="mix-art ${extra}" aria-hidden="true">
+          ${pack("chocolate")}
+          ${pack("caramel")}
+          ${pack("peanut")}
+        </div>`;
+      }
+
+      function productArt(product, extra = "") {
+        if (product.id === "mix") return mixArt(extra);
+        return pack(product.symbol, extra);
+      }
+
+      function renderProducts(filter = "all") {
+        const visibleProducts = products.filter((product) => filter === "all" || product.category === filter);
+        const grid = $("#product-grid");
+
+        grid.innerHTML = visibleProducts.map((product, index) => `
+          <article class="product-card" data-reveal data-delay="${index * 70}">
+            <button class="product-media" type="button" style="background:${product.color}" data-view="${product.id}" aria-label="View ${product.name}">
+              <span class="product-tag">${product.tag}</span>
+              ${product.id === "mix" ? mixArt() : pack(product.symbol, "single-pack")}
+              <span class="peek">TAKE A CLOSER LOOK ${icon("up-right", "icon-sm")}</span>
+            </button>
+
+            <div class="product-rating">
+              ${stars()}
+              <span>(${product.reviews})</span>
+            </div>
+
+            <div class="product-name-row">
+              <h3>${product.name}</h3>
+              <span class="product-price">$${product.price}</span>
+            </div>
+
+            <p class="product-meta">12 feel-good bars &nbsp;·&nbsp; 20g plant protein</p>
+
+            <button class="add-button" type="button" data-add="${product.id}" data-magnetic data-ripple>
+              ADD TO BAG ${icon("plus")}
+            </button>
+          </article>
+        `).join("");
+
+        $$('[data-filter]').forEach((button) => {
+          const selected = button.dataset.filter === filter;
+          button.classList.toggle("active", selected);
+          button.setAttribute("aria-pressed", String(selected));
+        });
+
+        window.TasteSkill?.refresh(grid);
+        window.ECC?.Universal?.refresh(grid);
+      }
+
+      function openDialog(id) {
+        const dialog = document.getElementById(id);
+        if (!dialog) return;
+
+        $$("dialog[open]").forEach((openModal) => {
+          if (openModal !== dialog) openModal.close();
+        });
+
+        document.body.classList.add("dialog-open");
+        closeMobileMenu();
+        hideToast();
+
+        if (typeof dialog.showModal === "function") dialog.showModal();
+        else dialog.setAttribute("open", "");
+      }
+
+      function subtotal() {
+        return cart.reduce((sum, item) => sum + getProduct(item.id).price * item.qty, 0);
+      }
+
+      function renderCart() {
+        const total = subtotal();
+        const count = cart.reduce((sum, item) => sum + item.qty, 0);
+
+        $$(".bag-count").forEach((element) => {
+          element.textContent = count;
+          element.classList.remove("pop");
+          void element.offsetWidth;
+          if (count) element.classList.add("pop");
+        });
+
+        $$('[data-open-cart]').forEach((button) => {
+          if (button.classList.contains("bag-button")) {
+            button.setAttribute("aria-label", `Open shopping bag, ${count} ${count === 1 ? "item" : "items"}`);
+          }
+        });
+
+        $("#cart-subtotal").textContent = money(total);
+        $("#shipping-message").textContent = total >= 50
+          ? "Good news! Your shipping is on us."
+          : `You're ${money(50 - total)} away from free shipping.`;
+        $("#shipping-progress").style.width = Math.min(total / 50 * 100, 100) + "%";
+        $("#checkout-button").disabled = !cart.length;
+
+        $("#cart-items").innerHTML = cart.length ? cart.map((item) => {
+          const product = getProduct(item.id);
+          return `
+            <article class="cart-item">
+              <div class="cart-item-art" style="background:${product.color}">
+                ${pack(product.symbol)}
+              </div>
+              <div class="cart-item-detail">
+                <div class="cart-item-name">
+                  <h3>${product.name}</h3>
+                  <strong>${money(product.price * item.qty)}</strong>
+                </div>
+                <p>12 bars per box</p>
+                <div class="cart-item-controls">
+                  <div class="quantity-control" aria-label="Quantity for ${product.name}">
+                    <button type="button" data-cart-change="-1" data-id="${item.id}" aria-label="Decrease ${product.name} quantity">${icon("minus")}</button>
+                    <span aria-live="polite">${item.qty}</span>
+                    <button type="button" data-cart-change="1" data-id="${item.id}" aria-label="Increase ${product.name} quantity" ${item.qty >= 99 ? "disabled" : ""}>${icon("plus")}</button>
+                  </div>
+                  <button class="remove-button" type="button" data-remove="${item.id}" aria-label="Remove ${product.name}">Remove</button>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("") : `
+          <div class="empty-cart">
+            ${icon("bag")}
+            <h3>A little empty. Let's fix that.</h3>
+            <p>Your next favorite snack is waiting.</p>
+            <button class="button button-lime" type="button" data-shop-from-cart data-ripple>
+              Explore the good stuff ${icon("arrow")}
+            </button>
+          </div>
+        `;
+
+        window.ECC?.Universal?.refresh($("#cart-items"));
+      }
+
+      function saveCart() {
+        writeStorage("goodbar-cart", cart);
+        renderCart();
+      }
+
+      function addToCart(id, quantity = 1, sourceElement) {
+        const product = getProduct(id);
+        if (!product) return;
+
+        const existing = cart.find((item) => item.id === id);
+        const requested = Math.max(1, Math.floor(Number(quantity) || 1));
+
+        if (existing && existing.qty >= 99) {
+          showToast("Your bag already has the maximum 99 boxes of this flavor.");
+          return;
+        }
+
+        if (existing) existing.qty = Math.min(99, existing.qty + requested);
+        else cart.push({ id, qty: Math.min(99, requested) });
+
+        saveCart();
+        showToast(`${product.name} added to your bag.`);
+
+        if (sourceElement) {
+          sourceElement.animate(
+            [{ transform: "scale(.96)" }, { transform: "scale(1)" }],
+            { duration: 450, easing: "cubic-bezier(.22, 1, .36, 1)" }
+          );
+        }
+      }
+
+      function showToast(message) {
+        clearTimeout(toastTimer);
+        $("#toast-message").textContent = message;
+        $("#toast").classList.add("show");
+        toastTimer = setTimeout(hideToast, 5000);
+      }
+
+      function hideToast() {
+        clearTimeout(toastTimer);
+        $("#toast").classList.remove("show");
+      }
+
+      $("#toast-close")?.addEventListener("click", hideToast);
+
+      function openProduct(id) {
+        const product = getProduct(id);
+        if (!product) return;
+
+        activeProduct = product;
+        productQuantity = 1;
+        $("#product-dialog").setAttribute("aria-label", `${product.name} details`);
+
+        $("#product-dialog-content").innerHTML = `
+          <div class="product-modal-grid">
+            <div class="product-modal-art" style="background:${product.color}">
+              ${productArt(product)}
+            </div>
+
+            <div class="product-modal-copy">
+              <p class="eyebrow">${product.tag}</p>
+              <h2 class="display">${product.name}</h2>
+              <div class="product-rating">${stars()}<span>4.9 · ${product.reviews} reviews</span></div>
+              <p>${product.description}</p>
+
+              <div class="nutrition-row">
+                <div><strong>20g</strong><span>Plant protein</span></div>
+                <div><strong>4g</strong><span>Sugar</span></div>
+                <div><strong>12</strong><span>Bars per box</span></div>
+              </div>
+
+              <p class="product-meta">${money(product.price)} per box · ${money(product.price / 12)} per bar</p>
+
+              <div class="purchase-row">
+                <div class="quantity-control">
+                  <button type="button" data-product-qty="-1" aria-label="Decrease quantity" id="product-minus" disabled>${icon("minus")}</button>
+                  <span id="product-quantity">1</span>
+                  <button type="button" data-product-qty="1" aria-label="Increase quantity" id="product-plus">${icon("plus")}</button>
+                </div>
+                <button class="button" type="button" id="product-add" data-ripple>
+                  ADD TO BAG — <span id="product-total">${money(product.price)}</span>
+                </button>
+              </div>
+
+              <p class="modal-mini-note">Free shipping on orders $50+</p>
+
+              <details style="margin-top:20px">
+                <summary>Ingredients &amp; allergens ${icon("plus")}</summary>
+                <p>${product.ingredients} Made in a facility that handles peanuts, tree nuts, soy, milk, and wheat.</p>
+              </details>
+            </div>
+          </div>
+        `;
+
+        openDialog("product-dialog");
+        window.ECC?.Universal?.refresh($("#product-dialog-content"));
+      }
+
+      const quizQuestions = [
+        {
+          eyebrow: "LET'S FIND YOUR KIND OF GOOD. · 1 OF 2",
+          title: "WHAT ARE YOU CRAVING?",
+          subtitle: "Go with your gut. It usually knows the good stuff.",
+          options: [
+            ["chocolate", "Something rich & chocolatey", "Brownie people, this is your moment."],
+            ["peanut", "A little nutty, a little crunchy", "Sweet meets salty. You get it."],
+            ["mix", "Honestly? A bit of everything.", "Life's too short to pick just one."]
+          ]
+        },
+        {
+          eyebrow: "ALMOST AT THE GOOD STUFF. · 2 OF 2",
+          title: "WHEN'S YOUR SNACK MOMENT?",
+          subtitle: "There's no wrong time for a goodbar.",
+          options: [
+            ["on-the-go", "Somewhere between everything", "A little fuel for a very full day."],
+            ["workout", "After I get moving", "Sweaty high-fives, then a good snack."],
+            ["afternoon", "That 3 p.m. feeling", "An afternoon pick-me-up, please."]
+          ]
+        }
+      ];
+
+      function renderQuiz() {
+        const content = $("#quiz-content");
+
+        if (quizStep < quizQuestions.length) {
+          const question = quizQuestions[quizStep];
+          content.innerHTML = `
+            <p class="eyebrow">${question.eyebrow}</p>
+            <h2 class="display">${question.title}</h2>
+            <p>${question.subtitle}</p>
+
+            <div class="quiz-progress" aria-label="Step ${quizStep + 1} of 2">
+              <span class="done"></span>
+              <span class="${quizStep === 1 ? "done" : ""}"></span>
+            </div>
+
+            <div class="quiz-options">
+              ${question.options.map((option) => `
+                <button class="quiz-option" type="button" data-quiz-answer="${option[0]}">
+                  <span>${option[1]}<small>${option[2]}</small></span>
+                  ${icon("arrow", "icon-sm")}
+                </button>
+              `).join("")}
+            </div>
+
+            ${quizStep ? `<button class="quiz-back" type="button" data-quiz-back>← Back to cravings</button>` : ""}
+          `;
+        } else {
+          const product = getProduct(quizAnswers[0]) || getProduct("mix");
+          const moments = {
+            "on-the-go": "Your new grab-it-and-go companion.",
+            "workout": "A little plant-powered post-movement goodness.",
+            "afternoon": "The best thing to happen to your afternoon."
+          };
+
+          content.innerHTML = `
+            <p class="eyebrow">IT'S A REALLY GOOD MATCH.</p>
+            <h2 class="display">YOU, MEET<br>${product.name}.</h2>
+            <p>${moments[quizAnswers[1]] || "Your new everyday favorite."}</p>
+            <div class="quiz-result-art" style="background:${product.color}">${productArt(product)}</div>
+            <p>${product.description}</p>
+            <button class="button" type="button" data-quiz-add="${product.id}" data-ripple>
+              ADD MY MATCH — ${money(product.price)} ${icon("arrow")}
+            </button>
+            <button class="quiz-back" type="button" data-quiz-restart>Let's try that again</button>
+          `;
+        }
+
+        window.ECC?.Universal?.refresh(content);
+      }
+
+      const infoPages = {
+        ingredients: {
+          title: "NOTHING TO HIDE.",
+          body: `
+            <p>Real food, thoughtfully put together. Each goodbar brings 20g of pea and brown rice protein, 4g of sugar, and a satisfying bite.</p>
+            <h3>Peanut Butter Crunch</h3>
+            <p>${products[0].ingredients}</p>
+            <h3>Chocolate Brownie</h3>
+            <p>${products[1].ingredients}</p>
+            <h3>Salted Caramel</h3>
+            <p>Pea protein, brown rice protein, almond butter, chicory root fiber, cocoa butter, tapioca syrup, coconut sugar, sea salt, natural vanilla and caramel flavors.</p>
+            <h3>A note on allergens</h3>
+            <p>Contains peanuts and/or almonds, depending on flavor. All bars are made in a facility that also handles peanuts, tree nuts, soy, milk, and wheat. Always consult the product wrapper for current nutritional and allergen information.</p>
+          `
+        },
+        story: {
+          title: "A LITTLE BAR.<br>A LOT OF GOOD.",
+          body: `
+            <p>We started with a pretty simple question: why does a protein bar have to taste like a protein bar?</p>
+            <p>Chalky bites. Endless ingredients. All function, no fun. We thought your everyday deserved something better.</p>
+            <p>So we put real ingredients, plant-powered protein, and genuinely delicious flavors in one very good little wrapper. Made for the commute, the trail, the desk drawer, and the between-it-all.</p>
+            <p>No complicated rituals. Just a little more good.</p>
+            <p><strong>goodbar is a concept storefront. Products, reviews, and brand stories shown here are illustrative.</strong></p>
+          `
+        },
+        shipping: {
+          title: "GOOD MOOD, DELIVERED.",
+          body: `
+            <h3>Shipping</h3>
+            <p>Our example shipping policy offers delivery across the contiguous United States within 3–5 business days. Standard shipping is $5.95, and orders of $50 or more ship free.</p>
+            <h3>Returns &amp; questions</h3>
+            <p>Food products cannot be returned after opening. If an order arrives damaged or incorrect, a real store would arrange a replacement or refund after reviewing the issue.</p>
+            <h3>About this storefront</h3>
+            <p>This is an interactive demonstration. No real products are sold or shipped, and no payments are processed.</p>
+          `
+        },
+        privacy: {
+          title: "YOUR GOOD BUSINESS.",
+          body: `
+            <p>This demonstration saves your shopping bag and, if you submit it, your newsletter email in your browser's local storage. This information is not sent to a server by this page.</p>
+            <p>Checkout fields are used only to demonstrate the checkout interface. No payment information is requested. You can remove saved data through your browser's site-data settings.</p>
+            <p>Fonts are served by Google Fonts and editorial photos by Unsplash. Those services may receive standard browser request information when their assets load.</p>
+          `
+        },
+        terms: {
+          title: "THE SMALL PRINT.",
+          body: `
+            <p>goodbar is a demonstration storefront. Product names, prices, nutrition information, testimonials, and shipping policies are illustrative and do not constitute a real offer for sale.</p>
+            <p>The shopping bag, flavor quiz, and checkout are interactive previews. Completing checkout creates a demo confirmation only. It does not place an order or charge you.</p>
+            <p>For real food purchases, always check the manufacturer's current ingredients, nutrition information, and allergen labeling.</p>
+          `
+        }
+      };
+
+      function showInfo(key) {
+        const page = infoPages[key];
+        if (!page) return;
+        $("#info-title").innerHTML = page.title;
+        $("#info-body").innerHTML = page.body;
+        openDialog("info-dialog");
+      }
+
+      const reviews = [
+        {
+          quote: "“Finally, a protein bar that doesn't taste like a compromise. The peanut butter one? Unreal.”",
+          name: "Alex M.",
+          initials: "AM",
+          color: "#e3e8d6"
+        },
+        {
+          quote: "“I keep one in my bag, my desk, and my car. At this point, it's less of a snack and more of a personality.”",
+          name: "Jess R.",
+          initials: "JR",
+          color: "#e7deee"
+        },
+        {
+          quote: "“The chocolate brownie tastes like an actual brownie. I had to check the wrapper twice.”",
+          name: "Sam T.",
+          initials: "ST",
+          color: "#f0d9c8"
+        },
+        {
+          quote: "“Bought the variety pack to find a favorite. The only problem? They're all my favorite.”",
+          name: "Taylor W.",
+          initials: "TW",
+          color: "#e3e8d6"
+        },
+        {
+          quote: "“My new post-hike ritual. Good ingredients, great texture, and no weird aftertaste. Sold.”",
+          name: "Jordan K.",
+          initials: "JK",
+          color: "#e7deee"
+        },
+        {
+          quote: "“The 3 p.m. snack situation has officially been handled. Already on my third box.”",
+          name: "Casey L.",
+          initials: "CL",
+          color: "#f0d9c8"
+        }
+      ];
+
+      function renderReviews() {
+        const strip = $("#review-strip");
+        strip.innerHTML = reviews.map((review, index) => `
+          <article class="review-card" data-reveal data-delay="${index * 45}">
+            ${stars()}
+            <blockquote>${review.quote}</blockquote>
+            <div class="review-author">
+              <span class="review-avatar" style="background:${review.color}">${review.initials}</span>
+              <strong>${review.name}</strong>
+              <span class="review-verified">${icon("check")} Happy snacker</span>
+            </div>
+          </article>
+        `).join("");
+
+        window.TasteSkill?.refresh(strip);
+      }
+
+      function scrollReviews(direction) {
+        const card = $(".review-card", $("#review-strip"));
+        if (!card) return;
+        const gap = parseFloat(getComputedStyle($("#review-strip")).gap);
+        const step = card.getBoundingClientRect().width + gap;
+        const strip = $("#review-strip");
+        const atEnd = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 8;
+
+        if (direction < 0 && atEnd) strip.scrollTo({ left: 0, behavior: "smooth" });
+        else if (direction < 0 && strip.scrollLeft <= 8) strip.scrollTo({ left: strip.scrollWidth, behavior: "smooth" });
+        else strip.scrollBy({ left: direction * step, behavior: "smooth" });
+      }
+
+      $("#review-prev")?.addEventListener("click", () => scrollReviews(-1));
+      $("#review-next")?.addEventListener("click", () => scrollReviews(1));
+
+      function openCheckout() {
+        if (!cart.length) return;
+        const amount = subtotal();
+        const shipping = amount >= 50 ? 0 : 5.95;
+
+        $("#checkout-content").innerHTML = `
+          <p class="eyebrow">ONE LAST LITTLE THING.</p>
+          <h2 class="display">CHECK OUT THE GOOD.</h2>
+          <p class="checkout-note"><strong>Demo checkout.</strong> No payment will be collected and no real order will be placed. You can use example details.</p>
+
+          <form class="checkout-form" id="checkout-form">
+            <label>
+              Full name
+              <input name="name" autocomplete="name" placeholder="Alex Good" required maxlength="100">
+            </label>
+            <label>
+              Email address
+              <input type="email" name="email" autocomplete="email" placeholder="alex@example.com" required maxlength="150">
+            </label>
+            <label>
+              Street address
+              <input name="address" autocomplete="street-address" placeholder="123 Good Street" required maxlength="150">
+            </label>
+            <div class="form-row">
+              <label>
+                City
+                <input name="city" autocomplete="address-level2" placeholder="Your city" required maxlength="80">
+              </label>
+              <label>
+                ZIP code
+                <input name="zip" autocomplete="postal-code" inputmode="numeric" placeholder="12345" pattern="[0-9]{5}(-[0-9]{4})?" title="Enter a five-digit US ZIP code" required maxlength="10">
+              </label>
+            </div>
+
+            <div class="checkout-total"><span>Subtotal</span><strong>${money(amount)}</strong></div>
+            <div class="checkout-total" style="padding-top:0"><span>Shipping</span><strong>${shipping ? money(shipping) : "On us!"}</strong></div>
+            <div class="checkout-total" style="border-top:1px solid var(--line);padding-top:16px"><strong>Demo total</strong><strong>${money(amount + shipping)}</strong></div>
+
+            <button class="button" type="submit" data-ripple>Place demo order ${icon("arrow")}</button>
+          </form>
+        `;
+
+        openDialog("checkout-dialog");
+        window.ECC?.Universal?.refresh($("#checkout-content"));
+      }
+
+      $("#checkout-button")?.addEventListener("click", openCheckout);
+
+      function closeMobileMenu() {
+        const nav = $("#mobile-nav");
+        const toggle = $("#mobile-toggle");
+        if (!nav || !toggle) return;
+        nav.hidden = true;
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
+        toggle.innerHTML = icon("menu");
+      }
+
+      $("#mobile-toggle")?.addEventListener("click", () => {
+        const nav = $("#mobile-nav");
+        const toggle = $("#mobile-toggle");
+        const willOpen = nav.hidden;
+        nav.hidden = !willOpen;
+        toggle.setAttribute("aria-expanded", String(willOpen));
+        toggle.setAttribute("aria-label", willOpen ? "Close menu" : "Open menu");
+        toggle.innerHTML = icon(willOpen ? "close" : "menu");
+      });
+
+      $$("#mobile-nav a").forEach((link) => link.addEventListener("click", closeMobileMenu));
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeMobileMenu();
+      });
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 650) closeMobileMenu();
+      });
+
+      document.addEventListener("click", (event) => {
+        const button = event.target.closest("button");
+        if (!button) return;
+
+        if (button.hasAttribute("data-close")) {
+          button.closest("dialog")?.close();
+        } else if (button.hasAttribute("data-open-cart")) {
+          renderCart();
+          openDialog("cart-dialog");
+        } else if (button.hasAttribute("data-open-quiz")) {
+          quizStep = 0;
+          quizAnswers = [];
+          renderQuiz();
+          openDialog("quiz-dialog");
+        } else if (button.dataset.filter) {
+          renderProducts(button.dataset.filter);
+        } else if (button.dataset.filterLink) {
+          renderProducts(button.dataset.filterLink);
+          $("#shop").scrollIntoView({ behavior: "smooth" });
+        } else if (button.dataset.view) {
+          openProduct(button.dataset.view);
+        } else if (button.dataset.add) {
+          addToCart(button.dataset.add, 1, button);
+        } else if (button.hasAttribute("data-cart-change")) {
+          const item = cart.find((entry) => entry.id === button.dataset.id);
+          if (!item) return;
+          item.qty = Math.min(99, item.qty + Number(button.dataset.cartChange));
+          cart = cart.filter((entry) => entry.qty > 0);
+          saveCart();
+        } else if (button.dataset.remove) {
+          cart = cart.filter((item) => item.id !== button.dataset.remove);
+          saveCart();
+        } else if (button.hasAttribute("data-shop-from-cart")) {
+          $("#cart-dialog").close();
+          $("#shop").scrollIntoView({ behavior: "smooth" });
+        } else if (button.hasAttribute("data-product-qty")) {
+          productQuantity = Math.max(1, Math.min(99, productQuantity + Number(button.dataset.productQty)));
+          $("#product-quantity").textContent = productQuantity;
+          $("#product-total").textContent = money(activeProduct.price * productQuantity);
+          $("#product-minus").disabled = productQuantity === 1;
+          $("#product-plus").disabled = productQuantity === 99;
+        } else if (button.id === "product-add") {
+          $("#product-dialog").close();
+          addToCart(activeProduct.id, productQuantity, button);
+        } else if (button.dataset.quizAnswer) {
+          quizAnswers[quizStep] = button.dataset.quizAnswer;
+          quizStep++;
+          renderQuiz();
+          const heading = $("#quiz-content h2");
+          if (heading) {
+            heading.setAttribute("tabindex", "-1");
+            heading.focus({ preventScroll: true });
+          }
+        } else if (button.hasAttribute("data-quiz-back")) {
+          quizStep = Math.max(0, quizStep - 1);
+          renderQuiz();
+        } else if (button.hasAttribute("data-quiz-restart")) {
+          quizStep = 0;
+          quizAnswers = [];
+          renderQuiz();
+        } else if (button.dataset.quizAdd) {
+          $("#quiz-dialog").close();
+          addToCart(button.dataset.quizAdd, 1, button);
+        } else if (button.dataset.info) {
+          showInfo(button.dataset.info);
+        }
+      });
+
+      $("#newsletter-form")?.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const input = $("#newsletter-email");
+
+        if (!input.checkValidity()) {
+          input.reportValidity();
+          return;
+        }
+
+        writeStorage("goodbar-newsletter", {
+          email: input.value.trim(),
+          date: new Date().toISOString()
+        });
+
+        $("#newsletter-status").textContent = "Thanks for the good energy! Your sign-up is saved on this device. This preview does not send emails.";
+        $("#newsletter-status").style.color = "var(--ink)";
+        input.value = "";
+        input.placeholder = "You're on the good side.";
+        $(".email-field button").innerHTML = icon("check");
+      });
+
+      document.addEventListener("submit", (event) => {
+        if (event.target.id !== "checkout-form") return;
+        event.preventDefault();
+
+        if (!event.target.reportValidity() || !cart.length) return;
+
+        const reference = "GB-" + Date.now().toString().slice(-6);
+        writeStorage("goodbar-demo-order", {
+          reference,
+          items: cart.map((item) => ({ ...item })),
+          date: new Date().toISOString()
+        });
+
+        cart = [];
+        saveCart();
+
+        $("#checkout-content").innerHTML = `
+          <div class="order-success">
+            <div class="success-icon">${icon("check")}</div>
+            <p class="eyebrow">THAT'S A WHOLE LOT OF GOOD.</p>
+            <h2 class="display">GOOD CHOICE,<br>GOOD HUMAN.</h2>
+            <p>Your demo order <strong>${reference}</strong> is complete.<br>No payment was taken and nothing will be shipped.<br>Thanks for taking goodbar for a spin.</p>
+            <button class="button" type="button" data-close data-ripple>Keep exploring ${icon("arrow")}</button>
+          </div>
+        `;
+
+        window.ECC?.Universal?.refresh($("#checkout-content"));
+        const heading = $("#checkout-content h2");
+        heading?.setAttribute("tabindex", "-1");
+        heading?.focus({ preventScroll: true });
+      });
+
+      const tasteDockToggle = $("#taste-dock-toggle");
+      const tastePanel = $("#taste-panel");
+
+      tasteDockToggle?.addEventListener("click", () => {
+        const willOpen = tastePanel.hidden;
+        tastePanel.hidden = !willOpen;
+        tasteDockToggle.setAttribute("aria-expanded", String(willOpen));
+      });
+
+      document.addEventListener("click", (event) => {
+        if (!tastePanel.hidden &&
+            !event.target.closest("#taste-panel") &&
+            !event.target.closest("#taste-dock")) {
+          tastePanel.hidden = true;
+          tasteDockToggle?.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      $("#taste-toggle")?.addEventListener("click", (event) => {
+        const enabled = event.currentTarget.getAttribute("aria-checked") !== "true";
+        event.currentTarget.setAttribute("aria-checked", String(enabled));
+        window.TasteSkill?.setEnabled(enabled);
+      });
+
+      $("#taste-cursor-toggle")?.addEventListener("click", (event) => {
+        const enabled = event.currentTarget.getAttribute("aria-checked") !== "true";
+        event.currentTarget.setAttribute("aria-checked", String(enabled));
+        window.TasteSkill?.setCursor(enabled);
+      });
+
+      $("#taste-intensity")?.addEventListener("input", (event) => {
+        window.TasteSkill?.setIntensity(event.target.value);
+      });
+
+      $("#taste-replay")?.addEventListener("click", () => {
+        window.TasteSkill?.replay();
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        document.querySelectorAll(".hero-pack").forEach((pack, index) => {
+          pack.animate(
+            [
+              { transform: "translateY(70px)", opacity: 0 },
+              { transform: "translateY(0)", opacity: 1 }
+            ],
+            {
+              duration: 900,
+              delay: index * 100,
+              easing: "cubic-bezier(.22, 1, .36, 1)",
+              fill: "backwards"
+            }
+          );
+        });
+      });
+
+      $("#year").textContent = new Date().getFullYear();
+      renderProducts();
+      renderReviews();
+      renderCart();
+
+      window.ECC?.Universal?.refresh();
+      window.TasteSkill?.refresh();
+    })();
+  </script>
+</body>
+</html>

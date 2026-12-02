@@ -1,0 +1,37 @@
+{
+  "name": "goodbar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "goodbar. — a single-file, dependency-light DTC storefront with 20g of plant protein and zero build step.",
+  "type": "module",
+  "homepage": "https://goodbar.codedematrixtech.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/walcott25/goodbar.git"
+  },
+  "author": "Fred Walcott <fredwalcott18@gmail.com> (https://codedematrixtech.com)",
+  "license": "MIT",
+  "keywords": [
+    "landing-page",
+    "storefront",
+    "html",
+    "css",
+    "vanilla-javascript",
+    "zero-dependencies",
+    "accessibility",
+    "static-site",
+    "github-pages"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "shots": "node scripts/screenshot.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check:docs": "node scripts/check-docs.mjs",
+    "check": "npm run check:links && npm run check:docs",
+    "serve:dist": "node scripts/dev.mjs --dir . --port 8080"
+  }
+}
