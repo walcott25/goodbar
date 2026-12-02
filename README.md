@@ -359,7 +359,7 @@ This is a static site: no backend, no database, no payment processing. Checkout 
 
 [MIT](LICENSE) © 2026 Fred Walcott — [CodeDeMatrix Technologies](https://codedematrixtech.com)
 
-The "goodbar." brand, product names, and copy are fictional and included for demonstration. Photography is served from Unsplash under the Unsplash License. Fonts are licensed under the SIL Open Font License.
+The "goodbar." brand, product names, and copy are fictional and included for demonstration. Third-party photography and typeface licensing is documented in [`NOTICE.md`](NOTICE.md).
 
 ---
 

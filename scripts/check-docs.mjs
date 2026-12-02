@@ -10,7 +10,7 @@
 import { readFile, readdir, access } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 
-const ROOT_DOCS = ["README.md", "CHANGELOG.md", "CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md"];
+const ROOT_DOCS = ["README.md", "CHANGELOG.md", "CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md", "NOTICE.md"];
 
 async function collectDocs(dir) {
   const entries = await readdir(dir, { withFileTypes: true });
